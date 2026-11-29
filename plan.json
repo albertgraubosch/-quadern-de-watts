@@ -1,6 +1,6 @@
 {
- "version": 74,
- "updated": "2026-11-28T21:00",
+ "version": 75,
+ "updated": "2026-11-29T21:00",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2246,7 +2246,9 @@
      "l": "Sessió",
      "x": "45′ a 5:05–5:35/km, ritme de conversa"
     }
-   ]
+   ],
+   "doneT": "No fet",
+   "doneNote": "Cap cursa a Strava. No es recupera: dimecres torna el rodatge."
   },
   {
    "d": "2026-11-30",
@@ -2289,7 +2291,7 @@
     }
    ],
    "fuel": "60 g/h d'hidrats i 2 bidons",
-   "note": "Fa més de 10 dies sense bici, així que l'FTP es queda a 245 i els blocs a 221–230 W (90–94 %). Primer bloc a 221, sense passar-te. Si surten amb esforç ≤ 7 i sense caiguda, dijous ja es nota i la setmana següent pugem. Pujada llarga i constant.",
+   "note": "Última bici el 20/11: fa 11 dies. L'FTP es queda a 245 i els blocs a 221–230 W (90–94 %). Primer bloc a 221, sense passar-te. Si surten amb esforç ≤ 7 i sense caiguda, dijous ja es nota i la setmana següent pugem. Pujada llarga i constant.",
    "steps": [
     {
      "l": "Escalfament",
@@ -6985,6 +6987,10 @@
   {
    "date": "2026-11-28",
    "text": "Avui res a Strava: el fons de 3 h cau i no el recupero. Setmana tancada amb ≈ 110 TSS, només les dues curses de 9,4 km (dl i dt) a 5:31–5:33, i ja són 9 dies sense bici. Demà, 45′ suaus a 5:05–5:35, res més. Dimarts, 3 × 12′ a 221–230 W: primer bloc a 221. Torno a proposar-ho: si entre setmana no et va bé, posem les claus de bici en cap de setmana. Digues-m'ho."
+  },
+  {
+   "date": "2026-11-29",
+   "text": "Avui res a Strava: el rodatge de 45′ cau i no es recupera. Setmana tancada amb ≈ 110 TSS, només les dues curses de 9,4 km (dl i dt) a 5:31–5:33/km. Ja van 9 dies sense bici. Demà, descans. Dimarts, 3 × 12′ a 221–230 W: el primer bloc a 221 i res de passar-te, que tornes de molts dies parat. A la tarda, gimnàs A amb 2 sèries de cames i dominades. Dissabte, 3 h amb 2 × 15′ de tempo."
   }
  ],
  "goals": [
