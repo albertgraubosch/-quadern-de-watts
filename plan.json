@@ -1,6 +1,6 @@
 {
- "version": 75,
- "updated": "2026-11-29T21:00",
+ "version": 76,
+ "updated": "2026-11-30T21:00",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2258,7 +2258,9 @@
    "note": "Descans.",
    "ord": 1,
    "k": 1,
-   "id": "s20261130"
+   "id": "s20261130",
+   "doneT": "Córrer suau 7,3 km",
+   "doneNote": "Fora del pla (era descans): 7,3 km en 38′16″ a 5:15/km, pla (0 m). Suau i dins del ritme de rodatge; ≈ 41 TSS."
   },
   {
    "d": "2026-12-01",
@@ -2291,7 +2293,7 @@
     }
    ],
    "fuel": "60 g/h d'hidrats i 2 bidons",
-   "note": "Última bici el 20/11: fa 11 dies. L'FTP es queda a 245 i els blocs a 221–230 W (90–94 %). Primer bloc a 221, sense passar-te. Si surten amb esforç ≤ 7 i sense caiguda, dijous ja es nota i la setmana següent pugem. Pujada llarga i constant.",
+   "note": "Última bici el 20/11: fa 11 dies. El rodatge de dilluns va ser suau (5:15/km) i no canvia res. FTP 245 i blocs a 221–230 W (90–94 %). Primer bloc a 221, sense passar-te. Si surten amb esforç ≤ 7 i sense caiguda, la setmana següent pugem. Pujada llarga i constant.",
    "steps": [
     {
      "l": "Escalfament",
@@ -2397,7 +2399,7 @@
    "tssH": 55,
    "ord": 1,
    "fuel": "Només aigua",
-   "note": "Primera presa de contacte amb el córrer abans del bloc de la mitja. Res de mirar el ritme.",
+   "note": "Ja has fet un rodatge dilluns: avui igual de suau, 5:05–5:35/km. Les rectes, relaxades. Res de mirar el ritme.",
    "steps": [
     {
      "l": "Sessió",
@@ -6991,6 +6993,10 @@
   {
    "date": "2026-11-29",
    "text": "Avui res a Strava: el rodatge de 45′ cau i no es recupera. Setmana tancada amb ≈ 110 TSS, només les dues curses de 9,4 km (dl i dt) a 5:31–5:33/km. Ja van 9 dies sense bici. Demà, descans. Dimarts, 3 × 12′ a 221–230 W: el primer bloc a 221 i res de passar-te, que tornes de molts dies parat. A la tarda, gimnàs A amb 2 sèries de cames i dominades. Dissabte, 3 h amb 2 × 15′ de tempo."
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Avui tocava descans i has sortit a córrer: 7,3 km a 5:15/km, pla, ≈ 41 TSS. Suau de veritat, cap problema. Últims 7 dies ≈ 97 TSS (dues curses): arribes molt fresc. Demà no canvia res: 3 × 12′ a 221–230 W, primer bloc a 221, i gimnàs A amb 2 sèries de cames i dominades. Dimecres, 40′ suaus + 4 rectes. Dijous, 4 × 6′ de força a 60–65 rpm."
   }
  ],
  "goals": [

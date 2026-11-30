@@ -1,14 +1,7 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "about": "Títols per a Strava. 'byDay': 5 frases fetes a mida per a l'activitat d'aquell dia (surten primer). 'phrases': banc general amb etiquetes (ride, run, gym, long, short, hard, easy, climb, morning, night, weekend, sunday, monday, weekday, rest, group, solo, pr); una frase només surt si l'activitat compleix totes les seves etiquetes. 'topical': actualitat amb dates (from/to).",
  "byDay": {
-  "2026-11-15": [
-   "A dues setmanes del 29-N les enquestes no es mouen. Les meves cames tampoc: 169 W la primera hora, 129 la segona.",
-   "El pla deia descans i he sortit igual: a dues setmanes de les eleccions, ningú respecta el diumenge.",
-   "Més de mil persones a Móra d'Ebre diuen que el món rural no està en venda. Jo l'he llogat 1h52 per 400 metres.",
-   "La inflació a les portades i els meus watts a la baixa: de la primera a la segona hora, un 24 % menys.",
-   "Bateria a dues ratlles i 10 PR igualment: rendiment de govern en funcions."
-  ],
   "2026-11-18": [
    "Els maquinistes de Rodalies endureixen el conflicte amb Renfe; jo he endurit la Z2 fins a Osor.",
    "Campanya del 29-N: prometia 1h30 suau i n'he fet 2h20. Com qualsevol programa electoral.",
@@ -43,6 +36,13 @@
    "El govern allarga el permís de dol a deu dies. El sweet spot només n'ha tingut un: dimecres ressuscita.",
    "L'escut torna a la porta del Parlament el 6 de desembre. La bici, a la porta de casa, encara m'espera.",
    "Planas diu que no a retallar dies al Mediterrani. Jo dic que no a la bici dos dies seguits."
+  ],
+  "2026-11-30": [
+   "Cyber Monday: tothom rebaixant preus i jo rebaixant el ritme a 5:15.",
+   "El pla deia descans. He trobat 7,3 km d'oferta de Cyber Monday i no m'he pogut resistir.",
+   "Sant Andreu, patró dels pescadors. Jo avui només he pescat 7 km plans.",
+   "Demà comença desembre i jo ja he obert la primera finestreta del calendari d'advent.",
+   "Zero metres de desnivell: l'única cosa plana d'aquest final de novembre."
   ]
  },
  "phrases": [
