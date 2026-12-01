@@ -1,6 +1,6 @@
 {
- "version": 76,
- "updated": "2026-11-30T21:00",
+ "version": 77,
+ "updated": "2026-12-01T21:00",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2310,7 +2310,9 @@
    ],
    "ord": 1,
    "k": 1,
-   "id": "s20261201"
+   "id": "s20261201",
+   "doneT": "Córrer suau 7,2 km",
+   "doneNote": "Les 3 × 12′ de sweet spot no s'han fet. En lloc seu, 7,15 km a 5:20/km amb 37 m de desnivell, l'últim km a 5:05: suau. ≈ 41 TSS. La clau passa a dijous."
   },
   {
    "d": "2026-12-01",
@@ -2382,7 +2384,9 @@
     }
    ],
    "k": 1,
-   "id": "s20261201g"
+   "id": "s20261201g",
+   "doneT": "No fet",
+   "doneNote": "Sense registre. Passa a dijous, després de la bici."
   },
   {
    "d": "2026-12-02",
@@ -2399,7 +2403,7 @@
    "tssH": 55,
    "ord": 1,
    "fuel": "Només aigua",
-   "note": "Ja has fet un rodatge dilluns: avui igual de suau, 5:05–5:35/km. Les rectes, relaxades. Res de mirar el ritme.",
+   "note": "Tercer dia seguit corrent (dl i dt suaus, bé): avui igual de suau, 5:05–5:35/km. Les rectes, relaxades. Res de mirar el ritme.",
    "steps": [
     {
      "l": "Sessió",
@@ -2416,11 +2420,11 @@
   {
    "d": "2026-12-03",
    "type": "int",
-   "z": "z3",
-   "cat": "force",
+   "z": "ss",
+   "cat": "ss",
    "key": true,
-   "t": "4 × 6′ de força-resistència",
-   "min": 100,
+   "t": "3 × 12′ sweet spot",
+   "min": 105,
    "maxMin": 120,
    "band": [
     0.56,
@@ -2432,31 +2436,31 @@
    ],
    "ints": [
     {
-     "n": 4,
-     "s": 360,
-     "lo": 0.8,
-     "hi": 0.87,
+     "n": 3,
+     "s": 720,
+     "lo": 0.9,
+     "hi": 0.94,
      "cad": [
-      60,
-      65
+      85,
+      92
      ],
-     "label": "Força 6′"
+     "label": "Sweet spot 12′"
     }
    ],
    "fuel": "60 g/h d'hidrats i 2 bidons",
-   "note": "Força a baixa cadència en pujada llarga (Àngels o Santa Pellaia). Genolls alineats.",
+   "note": "Ve de dimarts: la força-resistència cau aquesta setmana. Última bici el 20/11 (13 dies). FTP 245 i blocs a 221–230 W (90–94 %). Primer bloc a 221, sense passar-te. Si surten amb esforç ≤ 7 i sense caiguda, la propera clau pugem. Pujada llarga i constant (Àngels o Santa Pellaia).",
    "steps": [
     {
      "l": "Escalfament",
-     "x": "20′ a {60,70}"
+     "x": "20′ progressius fins a {70} + 2 × 1′ a {100}"
     },
     {
      "l": "Principal",
-     "x": "4 × 6′ a {80,87} a 60–65 rpm, assegut i amb el tronc quiet, 4′ suaus entre"
+     "x": "3 × 12′ a {90,94} amb 4′ suaus a {55}, cadència 85–90"
     },
     {
      "l": "Tornada",
-     "x": "Z2 a {60,70}"
+     "x": "Z2 a {60,70} fins a casa"
     }
    ],
    "ord": 1,
@@ -2464,57 +2468,55 @@
    "id": "s20261203"
   },
   {
-   "id": "s20261204",
-   "d": "2026-12-04",
-   "type": "run",
-   "z": "z2",
-   "cat": "run",
-   "t": "Córrer suau 40′",
-   "min": 40,
-   "km": 7.5,
-   "pace": [
-    305,
-    335
-   ],
-   "tssH": 55,
-   "ord": 1,
-   "k": 1,
-   "fuel": "Només aigua",
-   "note": "Tercer dia de córrer per no saltar de 15 a 33 km la setmana del 7. Molt suau: demà hi ha 3 h de bici amb tempo.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "40′ a 5:10–5:35/km, ritme de conversa"
-    }
-   ]
-  },
-  {
-   "d": "2026-12-04",
+   "d": "2026-12-03",
    "type": "gym",
-   "t": "Gimnàs B: tren superior i core",
-   "min": 45,
+   "t": "Gimnàs A: cames per córrer + tren superior",
+   "min": 50,
    "ord": 2,
-   "note": "Sense cames. Tren superior per tonificar i core per mantenir la postura quan arribi el cansament a la cursa.",
+   "note": "Ve de dimarts. Després de la bici. Fa dues setmanes que no hi ha registre de gimnàs: cames amb 2 sèries i el mateix pes de l'últim dia (dissabte hi ha 3 h amb tempo). Tren superior complet: press, rem i dominades.",
    "steps": [
     {
      "l": "Escalfament",
-     "x": "5′ de rem + mobilitat d'espatlles"
+     "x": "5′ de rem o bici + mobilitat de maluc i turmells"
+    },
+    {
+     "l": "Cames",
+     "x": "Búlgara, pes mort romanès i bessons a una cama"
     },
     {
      "l": "Tren superior",
-     "x": "Dominades, rem, press militar, flexions, bíceps i tríceps"
+     "x": "Press de banca, rem i dominades"
     },
     {
      "l": "Core",
-     "x": "Dead bug i planxa lateral"
+     "x": "Pallof press + planxa 2 × 40″"
     }
    ],
    "ex": [
     {
-     "n": "Dominades",
-     "sets": 4,
-     "reps": "màx.",
-     "bw": true
+     "n": "Zancada búlgara",
+     "sets": 3,
+     "reps": "8/cama",
+     "tip": "Puja de pes quan les 2 últimes surtin fàcils (ara 10 kg per mà)."
+    },
+    {
+     "n": "Pes mort romanès",
+     "sets": 3,
+     "reps": "8–10",
+     "tip": "Barra de 40 kg. Esquena neutra, baixa fins a sota el genoll."
+    },
+    {
+     "n": "Elevació de bessons a una cama",
+     "sets": 3,
+     "reps": "12/cama",
+     "bw": true,
+     "tip": "A un esglaó, baixant lent. Protegeix l'Aquil·les i el soli per córrer."
+    },
+    {
+     "n": "Press de banca",
+     "sets": 3,
+     "reps": "8–10",
+     "tip": "40 kg et va sobrat: prova 42,5–45 kg."
     },
     {
      "n": "Rem amb manuella",
@@ -2522,41 +2524,30 @@
      "reps": "10–12"
     },
     {
-     "n": "Press militar amb manuelles",
-     "sets": 3,
-     "reps": "10"
+     "n": "Dominades",
+     "sets": 4,
+     "reps": "màx.",
+     "bw": true,
+     "tip": "Sempre. Si no en surten, negatives de 3–4″."
     },
     {
-     "n": "Flexions",
-     "sets": 3,
-     "reps": "màx. − 2",
-     "bw": true
-    },
-    {
-     "n": "Curl de bíceps",
+     "n": "Pallof press",
      "sets": 2,
-     "reps": "12"
-    },
-    {
-     "n": "Extensió de tríceps",
-     "sets": 2,
-     "reps": "12"
-    },
-    {
-     "n": "Dead bug",
-     "sets": 2,
-     "reps": "10",
-     "bw": true
-    },
-    {
-     "n": "Planxa lateral",
-     "sets": 2,
-     "reps": "30″/costat",
-     "bw": true
+     "reps": "10/costat"
     }
    ],
    "k": 1,
-   "id": "s20261204g"
+   "id": "s20261203g"
+  },
+  {
+   "id": "s20261204",
+   "d": "2026-12-04",
+   "type": "rest",
+   "t": "Descans",
+   "min": 0,
+   "ord": 1,
+   "k": 1,
+   "note": "Descans total. Ja portes 3 curses aquesta setmana: el rodatge d'avui cau per no pujar massa de cop els km. Demà, 3 h amb tempo."
   },
   {
    "d": "2026-12-05",
@@ -2632,6 +2623,76 @@
    ],
    "k": 1,
    "id": "s20261206"
+  },
+  {
+   "d": "2026-12-06",
+   "type": "gym",
+   "t": "Gimnàs B: tren superior i core",
+   "min": 45,
+   "ord": 2,
+   "note": "Després del rodatge. Sense cames: dimarts hi ha el test de 2.000 m. Tren superior per tonificar i core per mantenir la postura quan arribi el cansament a la cursa.",
+   "steps": [
+    {
+     "l": "Escalfament",
+     "x": "5′ de rem + mobilitat d'espatlles"
+    },
+    {
+     "l": "Tren superior",
+     "x": "Dominades, rem, press militar, flexions, bíceps i tríceps"
+    },
+    {
+     "l": "Core",
+     "x": "Dead bug i planxa lateral"
+    }
+   ],
+   "ex": [
+    {
+     "n": "Dominades",
+     "sets": 4,
+     "reps": "màx.",
+     "bw": true
+    },
+    {
+     "n": "Rem amb manuella",
+     "sets": 3,
+     "reps": "10–12"
+    },
+    {
+     "n": "Press militar amb manuelles",
+     "sets": 3,
+     "reps": "10"
+    },
+    {
+     "n": "Flexions",
+     "sets": 3,
+     "reps": "màx. − 2",
+     "bw": true
+    },
+    {
+     "n": "Curl de bíceps",
+     "sets": 2,
+     "reps": "12"
+    },
+    {
+     "n": "Extensió de tríceps",
+     "sets": 2,
+     "reps": "12"
+    },
+    {
+     "n": "Dead bug",
+     "sets": 2,
+     "reps": "10",
+     "bw": true
+    },
+    {
+     "n": "Planxa lateral",
+     "sets": 2,
+     "reps": "30″/costat",
+     "bw": true
+    }
+   ],
+   "k": 1,
+   "id": "s20261206g"
   },
   {
    "d": "2026-12-07",
@@ -6997,6 +7058,10 @@
   {
    "date": "2026-11-30",
    "text": "Avui tocava descans i has sortit a córrer: 7,3 km a 5:15/km, pla, ≈ 41 TSS. Suau de veritat, cap problema. Últims 7 dies ≈ 97 TSS (dues curses): arribes molt fresc. Demà no canvia res: 3 × 12′ a 221–230 W, primer bloc a 221, i gimnàs A amb 2 sèries de cames i dominades. Dimecres, 40′ suaus + 4 rectes. Dijous, 4 × 6′ de força a 60–65 rpm."
+  },
+  {
+   "date": "2026-12-01",
+   "text": "Avui les 3 × 12′ no han sortit: 7,15 km a 5:20/km, l'últim a 5:05, ≈ 41 TSS. Suau, bé. Últims 7 dies ≈ 82 TSS: vas molt fresc, però ja són 11 dies sense bici. La clau no es perd: dijous 3 × 12′ a 221–230 W i gimnàs A després. La força-resistència cau. Divendres descans (fora el rodatge, ja en portes 3) i el gimnàs B passa a diumenge. Dissabte, 3 h amb 2 × 15′ de tempo."
   }
  ],
  "goals": [
