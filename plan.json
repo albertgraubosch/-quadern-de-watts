@@ -1,6 +1,6 @@
 {
- "version": 78,
- "updated": "2026-12-02T21:00",
+ "version": 79,
+ "updated": "2026-12-03T00:10",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -38,15 +38,15 @@
    "img": "media/mud.webp"
   },
   "7": {
-   "name": "Construcció IV",
+   "name": "Transició al córrer",
    "img": "media/peloton.webp"
   },
   "8": {
-   "name": "Mitja S1 · Mixt",
+   "name": "Mitja S1 · Arrencada",
    "img": "media/group.webp"
   },
   "9": {
-   "name": "Mitja S2 · Mixt",
+   "name": "Mitja S2 · Arrencada",
    "img": "media/gravel.webp"
   },
   "10": {
@@ -361,6 +361,41 @@
    "note": "Abans era descans. Com que diumenge no rodes, recuperem aquí una mica de volum suau."
   },
   {
+   "id": "s20261027b",
+   "d": "2026-10-27",
+   "ord": 1,
+   "type": "end",
+   "z": "z2",
+   "cat": "end",
+   "t": "Z2 de 2 h",
+   "min": 120,
+   "band": [
+    0.56,
+    0.75
+   ],
+   "cad": [
+    85,
+    90
+   ],
+   "k": 1,
+   "fuel": "Aigua amb electròlits i 40–60 g/h de carbohidrats",
+   "note": "Avui en lloc del fons llarg, que passa a diumenge. Ahir ja vas rodar gairebé 2 h amb molts pics: avui, Z2 de veritat. Dijous tens el sweet spot llarg.",
+   "steps": [
+    {
+     "l": "Escalfament",
+     "x": "10′ progressius fins a {61}"
+    },
+    {
+     "l": "Principal",
+     "x": "1h40 en Z2 a {61,73}, 85–90 rpm. A les pujades, màxim {75}"
+    },
+    {
+     "l": "Calma",
+     "x": "10′ suaus"
+    }
+   ]
+  },
+  {
    "cad": null,
    "cat": "force",
    "d": "2026-10-27",
@@ -405,41 +440,6 @@
    "id": "s20261029",
    "note": "Aquesta setmana no hi cap: dimarts fas fons llarg i dijous i dissabte tens els dos sweet spots. Torna a la setmana 3.",
    "status": "removed"
-  },
-  {
-   "id": "s20261027b",
-   "d": "2026-10-27",
-   "ord": 1,
-   "type": "end",
-   "z": "z2",
-   "cat": "end",
-   "t": "Z2 de 2 h",
-   "min": 120,
-   "band": [
-    0.56,
-    0.75
-   ],
-   "cad": [
-    85,
-    90
-   ],
-   "k": 1,
-   "fuel": "Aigua amb electròlits i 40–60 g/h de carbohidrats",
-   "note": "Avui en lloc del fons llarg, que passa a diumenge. Ahir ja vas rodar gairebé 2 h amb molts pics: avui, Z2 de veritat. Dijous tens el sweet spot llarg.",
-   "steps": [
-    {
-     "l": "Escalfament",
-     "x": "10′ progressius fins a {61}"
-    },
-    {
-     "l": "Principal",
-     "x": "1h40 en Z2 a {61,73}, 85–90 rpm. A les pujades, màxim {75}"
-    },
-    {
-     "l": "Calma",
-     "x": "10′ suaus"
-    }
-   ]
   },
   {
    "cat": "ss",
@@ -2420,54 +2420,33 @@
    "doneNote": "7,56 km en 41′55″ a 5:32/km, 66 m de desnivell, parcials entre 5:12 i 5:45. Suau de veritat (esforç 1/10); les rectes no es distingeixen gaire al GPS. ≈ 45 TSS."
   },
   {
+   "id": "s20261203",
    "d": "2026-12-03",
-   "type": "int",
-   "z": "ss",
-   "cat": "ss",
-   "key": true,
-   "t": "3 × 12′ sweet spot",
-   "min": 105,
-   "maxMin": 120,
-   "band": [
-    0.56,
-    0.75
+   "type": "run",
+   "z": "z2",
+   "cat": "run",
+   "t": "Córrer suau 40′ + 6 rectes",
+   "min": 44,
+   "km": 7.5,
+   "pace": [
+    305,
+    335
    ],
-   "cad": [
-    85,
-    95
-   ],
-   "ints": [
-    {
-     "n": 3,
-     "s": 720,
-     "lo": 0.9,
-     "hi": 0.94,
-     "cad": [
-      85,
-      92
-     ],
-     "label": "Sweet spot 12′"
-    }
-   ],
-   "fuel": "60 g/h d'hidrats i 2 bidons",
-   "note": "Última bici el 20/11 (13 dies) i tres dies seguits corrent suau (dl, dt, dc), tots tranquils: cames fresques. FTP 245 i blocs a 221–230 W (90–94 %). Primer bloc a 221, sense passar-te. Si surten amb esforç ≤ 7 i sense caiguda, la propera clau pugem. Pujada llarga i constant (Àngels o Santa Pellaia).",
-   "steps": [
-    {
-     "l": "Escalfament",
-     "x": "20′ progressius fins a {70} + 2 × 1′ a {100}"
-    },
-    {
-     "l": "Principal",
-     "x": "3 × 12′ a {90,94} amb 4′ suaus a {55}, cadència 85–90"
-    },
-    {
-     "l": "Tornada",
-     "x": "Z2 a {60,70} fins a casa"
-    }
-   ],
+   "tssH": 55,
    "ord": 1,
    "k": 1,
-   "id": "s20261203"
+   "fuel": "Només aigua",
+   "note": "Quart dia seguit corrent: suau de veritat. Les rectes, per activar les cames sense cansar.",
+   "steps": [
+    {
+     "l": "Sessió",
+     "x": "40′ a 5:05–5:35/km, ritme de conversa"
+    },
+    {
+     "l": "Rectes",
+     "x": "6 × 20″ ràpides i relaxades (ritme de 5K, no esprint), amb 1′ caminant entre"
+    }
+   ]
   },
   {
    "d": "2026-12-03",
@@ -2549,82 +2528,42 @@
    "min": 0,
    "ord": 1,
    "k": 1,
-   "note": "Descans total. Ja portes 3 curses aquesta setmana: el rodatge d'avui cau per no pujar massa de cop els km. Demà, 3 h amb tempo."
+   "note": "Descans total: portes 4 dies seguits corrent."
   },
   {
+   "id": "s20261205",
    "d": "2026-12-05",
-   "type": "long",
-   "z": "z3",
-   "cat": "long",
-   "key": true,
-   "t": "Fons de 3 h amb 2 × 15′ de tempo",
-   "min": 180,
-   "maxMin": 210,
-   "band": [
-    0.56,
-    0.75
-   ],
-   "cad": [
-    85,
-    92
-   ],
-   "ints": [
-    {
-     "n": 2,
-     "s": 900,
-     "lo": 0.78,
-     "hi": 0.83,
-     "cad": [
-      85,
-      90
-     ],
-     "label": "Tempo 15′"
-    }
-   ],
-   "fuel": "60–70 g/h d'hidrats. Comença al minut 30.",
-   "note": "Amb la grupeta si voleu, però els 2 blocs de tempo són teus.",
-   "steps": [
-    {
-     "l": "Primera hora",
-     "x": "Z2 a {61,70}"
-    },
-    {
-     "l": "Tempo",
-     "x": "2 × 15′ a {78,83} amb 10′ de Z2 entre"
-    },
-    {
-     "l": "Final",
-     "x": "Z2 a {61,72} fins a casa"
-    }
-   ],
+   "type": "rest",
+   "t": "Descans (o bici amb els col·legues)",
+   "min": 0,
    "ord": 1,
    "k": 1,
-   "id": "s20261205"
+   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
   },
   {
+   "id": "s20261206",
    "d": "2026-12-06",
    "type": "run",
    "z": "z2",
    "cat": "run",
-   "t": "Córrer suau 45′",
-   "min": 45,
-   "km": 8.5,
+   "t": "Tirada llarga suau 55′",
+   "min": 55,
+   "km": 10,
    "pace": [
     305,
     335
    ],
    "tssH": 55,
    "ord": 1,
+   "k": 1,
    "fuel": "Només aigua",
-   "note": "Rodatge suau. Diumenge vinent comença el bloc de la mitja de debò.",
+   "note": "Primera llarga del nou pla. Suau, sense mirar el ritme.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "45′ a 5:05–5:35/km, ritme de conversa"
+     "x": "55′ a 5:05–5:35/km, ritme de conversa"
     }
-   ],
-   "k": 1,
-   "id": "s20261206"
+   ]
   },
   {
    "d": "2026-12-06",
@@ -2750,57 +2689,7 @@
    ]
   },
   {
-   "d": "2026-12-09",
-   "type": "int",
-   "z": "z4",
-   "cat": "ss",
-   "key": true,
-   "t": "2 × 15′ de llindar",
-   "min": 105,
-   "maxMin": 120,
-   "band": [
-    0.56,
-    0.75
-   ],
-   "cad": [
-    85,
-    95
-   ],
-   "ints": [
-    {
-     "n": 2,
-     "s": 900,
-     "lo": 0.95,
-     "hi": 1.0,
-     "cad": [
-      85,
-      92
-     ],
-     "label": "Llindar 15′"
-    }
-   ],
-   "fuel": "60 g/h d'hidrats i 2 bidons",
-   "note": "Mantenim l'FTP mentre arrenca el córrer. Aquest és el dia dur de la bici.",
-   "steps": [
-    {
-     "l": "Escalfament",
-     "x": "20′ fins a {70} + 2 × 1′ a {100}"
-    },
-    {
-     "l": "Principal",
-     "x": "2 × 15′ a {95,100} amb 5′ suaus"
-    },
-    {
-     "l": "Tornada",
-     "x": "Z2 fins a casa"
-    }
-   ],
-   "ord": 1,
-   "k": 1,
-   "id": "s20261209"
-  },
-  {
-   "d": "2026-12-09",
+   "d": "2026-12-08",
    "type": "gym",
    "t": "Gimnàs A: cames per córrer + tren superior",
    "min": 50,
@@ -2869,7 +2758,32 @@
     }
    ],
    "k": 1,
-   "id": "s20261209g"
+   "id": "s20261208g"
+  },
+  {
+   "id": "s20261209",
+   "d": "2026-12-09",
+   "type": "run",
+   "z": "z2",
+   "cat": "run",
+   "t": "Córrer suau 45′",
+   "min": 45,
+   "km": 8.5,
+   "pace": [
+    305,
+    335
+   ],
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
+   "steps": [
+    {
+     "l": "Sessió",
+     "x": "45′ a 5:05–5:35/km, ritme de conversa"
+    }
+   ]
   },
   {
    "d": "2026-12-10",
@@ -2921,9 +2835,9 @@
    "type": "run",
    "z": "z2",
    "cat": "run",
-   "t": "Córrer suau 35′ + 6 rectes",
-   "min": 39,
-   "km": 6.5,
+   "t": "Córrer suau 40′ + 6 rectes",
+   "min": 44,
+   "km": 7.5,
    "pace": [
     305,
     335
@@ -2932,15 +2846,15 @@
    "ord": 1,
    "k": 1,
    "fuel": "Només aigua",
-   "note": "Quart dia de córrer (a petició teva). Suau de veritat: és per sumar km i adaptar les cames, no per entrenar el ritme.",
+   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "35′ a 5:05–5:35/km, ritme de conversa"
+     "x": "40′ a 5:05–5:35/km, ritme de conversa"
     },
     {
      "l": "Rectes",
-     "x": "6 × 20″ ràpides i relaxades, amb 1′ caminant entre"
+     "x": "6 × 20″ ràpides i relaxades (ritme de 5K, no esprint), amb 1′ caminant entre"
     }
    ]
   },
@@ -3015,41 +2929,23 @@
    "id": "s20261211g"
   },
   {
+   "id": "s20261212",
    "d": "2026-12-12",
-   "type": "end",
-   "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 3 h",
-   "min": 180,
-   "band": [
-    0.56,
-    0.72
-   ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Sortida de 3 h en Z2 (amb la grupeta si va tranquil·la). Menja des del minut 30.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
-    }
-   ],
-   "maxMin": 210,
+   "type": "rest",
+   "t": "Descans (o bici amb els col·legues)",
+   "min": 0,
    "ord": 1,
    "k": 1,
-   "id": "s20261212"
+   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
   },
   {
    "d": "2026-12-13",
    "type": "run",
    "z": "z2",
    "cat": "run",
-   "t": "Tirada llarga suau 60′",
-   "min": 60,
-   "km": 11,
+   "t": "Tirada llarga suau 65′",
+   "min": 65,
+   "km": 12,
    "pace": [
     305,
     335
@@ -3061,7 +2957,7 @@
    "steps": [
     {
      "l": "Sessió",
-     "x": "60′ a 5:05–5:35/km, ritme de conversa"
+     "x": "65′ a 5:05–5:35/km"
     }
    ],
    "k": 1,
@@ -3078,86 +2974,50 @@
    "id": "s20261214"
   },
   {
+   "id": "s20261215",
    "d": "2026-12-15",
    "type": "run",
-   "z": "z2",
+   "z": "z4",
    "cat": "run",
-   "t": "Córrer suau 45′ + 8 rectes",
-   "min": 49,
-   "km": 8.5,
+   "key": true,
+   "t": "5 × 1 km a 4:05",
+   "min": 55,
+   "km": 10,
    "pace": [
     305,
     335
    ],
-   "tssH": 55,
+   "tssH": 72,
    "ord": 1,
-   "fuel": "Només aigua",
-   "note": "Suau de veritat: si et costa parlar, vas massa ràpid. El 80 % dels km del pla són així.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "45′ a 5:05–5:35/km, ritme de conversa"
-    },
-    {
-     "l": "Rectes",
-     "x": "8 × 20″ ràpides i relaxades (ritme de 5K, no esprint), amb 1′ caminant o trotant entre"
-    }
-   ],
    "k": 1,
-   "id": "s20261215"
-  },
-  {
-   "d": "2026-12-16",
-   "type": "int",
-   "z": "z4",
-   "cat": "ss",
-   "key": true,
-   "t": "3 × 12′ de llindar",
-   "min": 110,
-   "maxMin": 125,
-   "band": [
-    0.56,
-    0.75
-   ],
-   "cad": [
-    85,
-    95
-   ],
-   "ints": [
-    {
-     "n": 3,
-     "s": 720,
-     "lo": 0.95,
-     "hi": 1.0,
-     "cad": [
-      85,
-      92
-     ],
-     "label": "Llindar 12′"
-    }
-   ],
-   "fuel": "60 g/h d'hidrats i 2 bidons",
-   "note": "Última clau dura de bici abans que el córrer passi a manar.",
+   "work": {
+    "n": 5,
+    "dist": 1000,
+    "pace": [
+     242,
+     248
+    ],
+    "rec": "2′"
+   },
+   "fuel": "Aigua.",
+   "note": "Primeres sèries de veritat. Ritme ajustat amb el test de 2.000 m. Regulars: l'última com la primera.",
    "steps": [
     {
      "l": "Escalfament",
-     "x": "20′ fins a {70} + 2 × 1′ a {100}"
+     "x": "15′ suau a 5:20–5:40/km + 4 rectes de 20″"
     },
     {
-     "l": "Principal",
-     "x": "3 × 12′ a {95,100} amb 4′ suaus"
+     "l": "Sèries",
+     "x": "5 × 1 km a 4:02–4:08/km amb 2′ trotant"
     },
     {
-     "l": "Tornada",
-     "x": "Z2 fins a casa"
+     "l": "Tornada a la calma",
+     "x": "10′ molt suau + estiraments"
     }
-   ],
-   "ord": 1,
-   "k": 1,
-   "id": "s20261216"
+   ]
   },
   {
-   "d": "2026-12-16",
+   "d": "2026-12-15",
    "type": "gym",
    "t": "Gimnàs A: cames per córrer + tren superior",
    "min": 50,
@@ -3226,7 +3086,32 @@
     }
    ],
    "k": 1,
-   "id": "s20261216g"
+   "id": "s20261215g"
+  },
+  {
+   "id": "s20261216",
+   "d": "2026-12-16",
+   "type": "run",
+   "z": "z2",
+   "cat": "run",
+   "t": "Córrer suau 45′",
+   "min": 45,
+   "km": 8.5,
+   "pace": [
+    305,
+    335
+   ],
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
+   "steps": [
+    {
+     "l": "Sessió",
+     "x": "45′ a 5:05–5:35/km, ritme de conversa"
+    }
+   ]
   },
   {
    "d": "2026-12-17",
@@ -3278,8 +3163,8 @@
    "type": "run",
    "z": "z2",
    "cat": "run",
-   "t": "Córrer suau 40′",
-   "min": 40,
+   "t": "Córrer suau 40′ + 8 rectes",
+   "min": 44,
    "km": 7.5,
    "pace": [
     305,
@@ -3289,11 +3174,15 @@
    "ord": 1,
    "k": 1,
    "fuel": "Només aigua",
-   "note": "Quart dia de córrer (a petició teva). Suau de veritat: és per sumar km i adaptar les cames, no per entrenar el ritme.",
+   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
    "steps": [
     {
      "l": "Sessió",
      "x": "40′ a 5:05–5:35/km, ritme de conversa"
+    },
+    {
+     "l": "Rectes",
+     "x": "8 × 20″ ràpides i relaxades (ritme de 5K, no esprint), amb 1′ caminant entre"
     }
    ]
   },
@@ -3368,41 +3257,23 @@
    "id": "s20261218g"
   },
   {
+   "id": "s20261219",
    "d": "2026-12-19",
-   "type": "end",
-   "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 3 h",
-   "min": 180,
-   "band": [
-    0.56,
-    0.72
-   ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Z2 de veritat: és motor aeròbic que també serveix per córrer, sense l'impacte. Res d'esprints ni segments.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
-    }
-   ],
-   "maxMin": 210,
+   "type": "rest",
+   "t": "Descans (o bici amb els col·legues)",
+   "min": 0,
    "ord": 1,
    "k": 1,
-   "id": "s20261219"
+   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
   },
   {
    "d": "2026-12-20",
    "type": "run",
    "z": "z2",
    "cat": "run",
-   "t": "Tirada llarga suau 70′",
-   "min": 70,
-   "km": 13,
+   "t": "Tirada llarga suau 75′",
+   "min": 75,
+   "km": 14,
    "pace": [
     305,
     335
@@ -3414,7 +3285,7 @@
    "steps": [
     {
      "l": "Sessió",
-     "x": "70′ a 5:05–5:35/km, ritme de conversa"
+     "x": "75′ a 5:05–5:35/km"
     }
    ],
    "k": 1,
@@ -3546,31 +3417,29 @@
    "id": "s20261222g"
   },
   {
+   "id": "s20261223",
    "d": "2026-12-23",
-   "type": "end",
+   "type": "run",
    "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 1h30",
-   "min": 90,
-   "band": [
-    0.56,
-    0.72
+   "cat": "run",
+   "t": "Córrer suau 45′",
+   "min": 45,
+   "km": 8.5,
+   "pace": [
+    305,
+    335
    ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Z2 de bici: volum aeròbic sense impacte. Suau de veritat, que demà toca qualitat.",
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
+     "x": "45′ a 5:05–5:35/km, ritme de conversa"
     }
-   ],
-   "ord": 1,
-   "k": 1,
-   "id": "s20261223"
+   ]
   },
   {
    "d": "2026-12-24",
@@ -3715,32 +3584,14 @@
    "id": "s20261225g"
   },
   {
+   "id": "s20261226",
    "d": "2026-12-26",
-   "type": "end",
-   "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 2–3 h amb la grupeta",
-   "min": 120,
-   "band": [
-    0.56,
-    0.72
-   ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Amb els col·legues, però en Z2: demà hi ha la llarga. Si el grup tira, a roda.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
-    }
-   ],
-   "maxMin": 180,
+   "type": "rest",
+   "t": "Descans (o bici amb els col·legues)",
+   "min": 0,
    "ord": 1,
    "k": 1,
-   "id": "s20261226"
+   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
   },
   {
    "d": "2026-12-27",
@@ -3898,31 +3749,29 @@
    "id": "s20261229g"
   },
   {
+   "id": "s20261230",
    "d": "2026-12-30",
-   "type": "end",
+   "type": "run",
    "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 1h30",
-   "min": 90,
-   "band": [
-    0.56,
-    0.72
+   "cat": "run",
+   "t": "Córrer suau 45′",
+   "min": 45,
+   "km": 8.5,
+   "pace": [
+    305,
+    335
    ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Z2 de bici: volum aeròbic sense impacte. Suau de veritat, que demà toca qualitat.",
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
+     "x": "45′ a 5:05–5:35/km, ritme de conversa"
     }
-   ],
-   "ord": 1,
-   "k": 1,
-   "id": "s20261230"
+   ]
   },
   {
    "d": "2026-12-31",
@@ -4067,32 +3916,14 @@
    "id": "s20270101g"
   },
   {
+   "id": "s20270102",
    "d": "2027-01-02",
-   "type": "end",
-   "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 2–3 h amb la grupeta",
-   "min": 120,
-   "band": [
-    0.56,
-    0.72
-   ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Amb els col·legues, però en Z2: demà hi ha la llarga. Si el grup tira, a roda.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
-    }
-   ],
-   "maxMin": 180,
+   "type": "rest",
+   "t": "Descans (o bici amb els col·legues)",
+   "min": 0,
    "ord": 1,
    "k": 1,
-   "id": "s20270102"
+   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
   },
   {
    "d": "2027-01-03",
@@ -4250,31 +4081,29 @@
    "id": "s20270105g"
   },
   {
+   "id": "s20270106",
    "d": "2027-01-06",
-   "type": "end",
+   "type": "run",
    "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 1h30",
-   "min": 90,
-   "band": [
-    0.56,
-    0.72
+   "cat": "run",
+   "t": "Córrer suau 50′",
+   "min": 50,
+   "km": 9.5,
+   "pace": [
+    305,
+    335
    ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Z2 de bici: volum aeròbic sense impacte. Suau de veritat, que demà toca qualitat.",
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
+     "x": "50′ a 5:05–5:35/km, ritme de conversa"
     }
-   ],
-   "ord": 1,
-   "k": 1,
-   "id": "s20270106"
+   ]
   },
   {
    "d": "2027-01-07",
@@ -4419,32 +4248,14 @@
    "id": "s20270108g"
   },
   {
+   "id": "s20270109",
    "d": "2027-01-09",
-   "type": "end",
-   "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 2–3 h amb la grupeta",
-   "min": 120,
-   "band": [
-    0.56,
-    0.72
-   ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Amb els col·legues, però en Z2: demà hi ha la llarga. Si el grup tira, a roda.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
-    }
-   ],
-   "maxMin": 180,
+   "type": "rest",
+   "t": "Descans (o bici amb els col·legues)",
+   "min": 0,
    "ord": 1,
    "k": 1,
-   "id": "s20270109"
+   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
   },
   {
    "d": "2027-01-10",
@@ -4615,31 +4426,29 @@
    "id": "s20270112g"
   },
   {
+   "id": "s20270113",
    "d": "2027-01-13",
-   "type": "end",
+   "type": "run",
    "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 1h30",
-   "min": 90,
-   "band": [
-    0.56,
-    0.72
+   "cat": "run",
+   "t": "Córrer suau 50′",
+   "min": 50,
+   "km": 9.5,
+   "pace": [
+    305,
+    335
    ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Z2 de bici: volum aeròbic sense impacte. Suau de veritat, que demà toca qualitat.",
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
+     "x": "50′ a 5:05–5:35/km, ritme de conversa"
     }
-   ],
-   "ord": 1,
-   "k": 1,
-   "id": "s20270113"
+   ]
   },
   {
    "d": "2027-01-14",
@@ -4784,32 +4593,14 @@
    "id": "s20270115g"
   },
   {
+   "id": "s20270116",
    "d": "2027-01-16",
-   "type": "end",
-   "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 2–3 h amb la grupeta",
-   "min": 120,
-   "band": [
-    0.56,
-    0.72
-   ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Amb els col·legues, però en Z2: demà hi ha la llarga. Si el grup tira, a roda.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
-    }
-   ],
-   "maxMin": 180,
+   "type": "rest",
+   "t": "Descans (o bici amb els col·legues)",
+   "min": 0,
    "ord": 1,
    "k": 1,
-   "id": "s20270116"
+   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
   },
   {
    "d": "2027-01-17",
@@ -4967,31 +4758,29 @@
    "id": "s20270119g"
   },
   {
+   "id": "s20270120",
    "d": "2027-01-20",
-   "type": "end",
+   "type": "run",
    "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 1h30",
-   "min": 90,
-   "band": [
-    0.56,
-    0.72
+   "cat": "run",
+   "t": "Córrer suau 50′",
+   "min": 50,
+   "km": 9.5,
+   "pace": [
+    305,
+    335
    ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Z2 de bici: volum aeròbic sense impacte. Suau de veritat, que demà toca qualitat.",
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
+     "x": "50′ a 5:05–5:35/km, ritme de conversa"
     }
-   ],
-   "ord": 1,
-   "k": 1,
-   "id": "s20270120"
+   ]
   },
   {
    "d": "2027-01-21",
@@ -5136,32 +4925,14 @@
    "id": "s20270122g"
   },
   {
+   "id": "s20270123",
    "d": "2027-01-23",
-   "type": "end",
-   "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 2–3 h amb la grupeta",
-   "min": 120,
-   "band": [
-    0.56,
-    0.72
-   ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Amb els col·legues, però en Z2: demà hi ha la llarga. Si el grup tira, a roda.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
-    }
-   ],
-   "maxMin": 180,
+   "type": "rest",
+   "t": "Descans (o bici amb els col·legues)",
+   "min": 0,
    "ord": 1,
    "k": 1,
-   "id": "s20270123"
+   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
   },
   {
    "d": "2027-01-24",
@@ -5332,31 +5103,29 @@
    "id": "s20270126g"
   },
   {
+   "id": "s20270127",
    "d": "2027-01-27",
-   "type": "end",
+   "type": "run",
    "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 1h30",
-   "min": 90,
-   "band": [
-    0.56,
-    0.72
+   "cat": "run",
+   "t": "Córrer suau 35′",
+   "min": 35,
+   "km": 6.5,
+   "pace": [
+    305,
+    335
    ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Z2 de veritat: és motor aeròbic que també serveix per córrer, sense l'impacte. Res d'esprints ni segments.",
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Setmana de descàrrega: curt i suau. Diumenge, test de 10K.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
+     "x": "35′ a 5:05–5:35/km, ritme de conversa"
     }
-   ],
-   "ord": 1,
-   "k": 1,
-   "id": "s20270127"
+   ]
   },
   {
    "d": "2027-01-28",
@@ -5413,31 +5182,14 @@
    "id": "s20270129"
   },
   {
+   "id": "s20270130",
    "d": "2027-01-30",
-   "type": "end",
-   "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 1h30 (opcional)",
-   "min": 90,
-   "band": [
-    0.56,
-    0.72
-   ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Molt suau i curt, o descans. Demà test.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
-    }
-   ],
+   "type": "rest",
+   "t": "Descans",
+   "min": 0,
    "ord": 1,
    "k": 1,
-   "id": "s20270130"
+   "note": "Descans: demà test de 10K. Si vas amb bici, només 1 h molt suau."
   },
   {
    "d": "2027-01-31",
@@ -5608,31 +5360,29 @@
    "id": "s20270202g"
   },
   {
+   "id": "s20270203",
    "d": "2027-02-03",
-   "type": "end",
+   "type": "run",
    "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 1h30",
-   "min": 90,
-   "band": [
-    0.56,
-    0.72
+   "cat": "run",
+   "t": "Córrer suau 50′",
+   "min": 50,
+   "km": 9.5,
+   "pace": [
+    305,
+    335
    ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Z2 de bici: volum aeròbic sense impacte. Suau de veritat, que demà toca qualitat.",
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
+     "x": "50′ a 5:05–5:35/km, ritme de conversa"
     }
-   ],
-   "ord": 1,
-   "k": 1,
-   "id": "s20270203"
+   ]
   },
   {
    "d": "2027-02-04",
@@ -5777,32 +5527,14 @@
    "id": "s20270205g"
   },
   {
+   "id": "s20270206",
    "d": "2027-02-06",
-   "type": "end",
-   "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 2–3 h amb la grupeta",
-   "min": 120,
-   "band": [
-    0.56,
-    0.72
-   ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Amb els col·legues, però en Z2: demà hi ha la llarga. Si el grup tira, a roda.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
-    }
-   ],
-   "maxMin": 180,
+   "type": "rest",
+   "t": "Descans (o bici amb els col·legues)",
+   "min": 0,
    "ord": 1,
    "k": 1,
-   "id": "s20270206"
+   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
   },
   {
    "d": "2027-02-07",
@@ -5973,31 +5705,29 @@
    "id": "s20270209g"
   },
   {
+   "id": "s20270210",
    "d": "2027-02-10",
-   "type": "end",
+   "type": "run",
    "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 1h30",
-   "min": 90,
-   "band": [
-    0.56,
-    0.72
+   "cat": "run",
+   "t": "Córrer suau 50′",
+   "min": 50,
+   "km": 9.5,
+   "pace": [
+    305,
+    335
    ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Z2 de bici: volum aeròbic sense impacte. Suau de veritat, que demà toca qualitat.",
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
+     "x": "50′ a 5:05–5:35/km, ritme de conversa"
     }
-   ],
-   "ord": 1,
-   "k": 1,
-   "id": "s20270210"
+   ]
   },
   {
    "d": "2027-02-11",
@@ -6142,32 +5872,14 @@
    "id": "s20270212g"
   },
   {
+   "id": "s20270213",
    "d": "2027-02-13",
-   "type": "end",
-   "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 2–3 h amb la grupeta",
-   "min": 120,
-   "band": [
-    0.56,
-    0.72
-   ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Amb els col·legues, però en Z2: demà hi ha la llarga. Si el grup tira, a roda.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
-    }
-   ],
-   "maxMin": 180,
+   "type": "rest",
+   "t": "Descans (o bici amb els col·legues)",
+   "min": 0,
    "ord": 1,
    "k": 1,
-   "id": "s20270213"
+   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
   },
   {
    "d": "2027-02-14",
@@ -6325,31 +6037,29 @@
    "id": "s20270216g"
   },
   {
+   "id": "s20270217",
    "d": "2027-02-17",
-   "type": "end",
+   "type": "run",
    "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 1h30",
-   "min": 90,
-   "band": [
-    0.56,
-    0.72
+   "cat": "run",
+   "t": "Córrer suau 45′",
+   "min": 45,
+   "km": 8.5,
+   "pace": [
+    305,
+    335
    ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Z2 de bici: volum aeròbic sense impacte. Suau de veritat, que demà toca qualitat.",
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
+     "x": "45′ a 5:05–5:35/km, ritme de conversa"
     }
-   ],
-   "ord": 1,
-   "k": 1,
-   "id": "s20270217"
+   ]
   },
   {
    "d": "2027-02-18",
@@ -6494,32 +6204,14 @@
    "id": "s20270219g"
   },
   {
+   "id": "s20270220",
    "d": "2027-02-20",
-   "type": "end",
-   "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 2–3 h amb la grupeta",
-   "min": 120,
-   "band": [
-    0.56,
-    0.72
-   ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Amb els col·legues, però en Z2: demà hi ha la llarga. Si el grup tira, a roda.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
-    }
-   ],
-   "maxMin": 180,
+   "type": "rest",
+   "t": "Descans (o bici amb els col·legues)",
+   "min": 0,
    "ord": 1,
    "k": 1,
-   "id": "s20270220"
+   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
   },
   {
    "d": "2027-02-21",
@@ -6688,31 +6380,29 @@
    "id": "s20270223g"
   },
   {
+   "id": "s20270224",
    "d": "2027-02-24",
-   "type": "end",
+   "type": "run",
    "z": "z2",
-   "cat": "end",
-   "t": "Bici Z2 1h30 (opcional)",
-   "min": 90,
-   "band": [
-    0.56,
-    0.72
+   "cat": "run",
+   "t": "Córrer suau 30′",
+   "min": 30,
+   "km": 5.5,
+   "pace": [
+    305,
+    335
    ],
-   "cad": [
-    85,
-    92
-   ],
-   "fuel": "Aigua i 30–40 g/h d'hidrats",
-   "note": "Molt suau, o descans si tens les cames carregades.",
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Setmana de la cursa: curt i molt suau.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "Z2 a {60,72}, cadència 85–92 rpm. A les pujades, assegut i sense passar de {80}."
+     "x": "30′ a 5:05–5:35/km, ritme de conversa"
     }
-   ],
-   "ord": 1,
-   "k": 1,
-   "id": "s20270224"
+   ]
   },
   {
    "d": "2027-02-25",
@@ -7068,6 +6758,10 @@
   {
    "date": "2026-12-02",
    "text": "Avui, rodatge de manual: 7,56 km a 5:32/km, 66 m, esforç 1/10, ≈ 45 TSS. Tres dies seguits corrent i tots suaus. Últims 7 dies ≈ 127 TSS, tot de córrer: vas fresquíssim. Demà toca el que importa: 3 × 12′ a 221–230 W, primer bloc a 221, i gimnàs A després amb 2 sèries de cames. Són 13 dies sense bici: aquesta clau no pot caure. Divendres descans i dissabte 3 h amb 2 × 15′ de tempo."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Canvi de rumb: tot per la mitja. 5 dies de córrer (dt sèries, dc suau, dj tempo, dv suau amb rectes, dg llarga), dilluns descans i dissabte descans o bici amb els col·legues en Z2 si et ve de gust. La bici ja no és obligatòria. Volum: de ~40 km aquesta setmana a 60–65 km al pic (gener i febrer). Demà 40′ suaus + 6 rectes i gimnàs A."
   }
  ],
  "goals": [
