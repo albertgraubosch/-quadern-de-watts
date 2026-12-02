@@ -1,6 +1,6 @@
 {
- "version": 77,
- "updated": "2026-12-01T21:00",
+ "version": 78,
+ "updated": "2026-12-02T21:00",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2415,7 +2415,9 @@
     }
    ],
    "k": 1,
-   "id": "s20261202"
+   "id": "s20261202",
+   "doneT": "Córrer suau 7,6 km",
+   "doneNote": "7,56 km en 41′55″ a 5:32/km, 66 m de desnivell, parcials entre 5:12 i 5:45. Suau de veritat (esforç 1/10); les rectes no es distingeixen gaire al GPS. ≈ 45 TSS."
   },
   {
    "d": "2026-12-03",
@@ -2448,7 +2450,7 @@
     }
    ],
    "fuel": "60 g/h d'hidrats i 2 bidons",
-   "note": "Ve de dimarts: la força-resistència cau aquesta setmana. Última bici el 20/11 (13 dies). FTP 245 i blocs a 221–230 W (90–94 %). Primer bloc a 221, sense passar-te. Si surten amb esforç ≤ 7 i sense caiguda, la propera clau pugem. Pujada llarga i constant (Àngels o Santa Pellaia).",
+   "note": "Última bici el 20/11 (13 dies) i tres dies seguits corrent suau (dl, dt, dc), tots tranquils: cames fresques. FTP 245 i blocs a 221–230 W (90–94 %). Primer bloc a 221, sense passar-te. Si surten amb esforç ≤ 7 i sense caiguda, la propera clau pugem. Pujada llarga i constant (Àngels o Santa Pellaia).",
    "steps": [
     {
      "l": "Escalfament",
@@ -7062,6 +7064,10 @@
   {
    "date": "2026-12-01",
    "text": "Avui les 3 × 12′ no han sortit: 7,15 km a 5:20/km, l'últim a 5:05, ≈ 41 TSS. Suau, bé. Últims 7 dies ≈ 82 TSS: vas molt fresc, però ja són 11 dies sense bici. La clau no es perd: dijous 3 × 12′ a 221–230 W i gimnàs A després. La força-resistència cau. Divendres descans (fora el rodatge, ja en portes 3) i el gimnàs B passa a diumenge. Dissabte, 3 h amb 2 × 15′ de tempo."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Avui, rodatge de manual: 7,56 km a 5:32/km, 66 m, esforç 1/10, ≈ 45 TSS. Tres dies seguits corrent i tots suaus. Últims 7 dies ≈ 127 TSS, tot de córrer: vas fresquíssim. Demà toca el que importa: 3 × 12′ a 221–230 W, primer bloc a 221, i gimnàs A després amb 2 sèries de cames. Són 13 dies sense bici: aquesta clau no pot caure. Divendres descans i dissabte 3 h amb 2 × 15′ de tempo."
   }
  ],
  "goals": [
