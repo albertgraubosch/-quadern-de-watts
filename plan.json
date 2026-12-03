@@ -1,6 +1,6 @@
 {
- "version": 79,
- "updated": "2026-12-03T00:10",
+ "version": 80,
+ "updated": "2026-12-03T20:50",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2446,7 +2446,9 @@
      "l": "Rectes",
      "x": "6 × 20″ ràpides i relaxades (ritme de 5K, no esprint), amb 1′ caminant entre"
     }
-   ]
+   ],
+   "doneT": "No fet",
+   "doneNote": "Cap cursa a Strava a les 20:50. No es recupera: divendres torna el suau amb rectes."
   },
   {
    "d": "2026-12-03",
@@ -2518,37 +2520,19 @@
     }
    ],
    "k": 1,
-   "id": "s20261203g"
+   "id": "s20261203g",
+   "doneT": "No fet",
+   "doneNote": "Sense registre. Les cames esperen al dimarts del test; el tren superior passa a divendres."
   },
   {
    "id": "s20261204",
    "d": "2026-12-04",
-   "type": "rest",
-   "t": "Descans",
-   "min": 0,
-   "ord": 1,
-   "k": 1,
-   "note": "Descans total: portes 4 dies seguits corrent."
-  },
-  {
-   "id": "s20261205",
-   "d": "2026-12-05",
-   "type": "rest",
-   "t": "Descans (o bici amb els col·legues)",
-   "min": 0,
-   "ord": 1,
-   "k": 1,
-   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
-  },
-  {
-   "id": "s20261206",
-   "d": "2026-12-06",
    "type": "run",
    "z": "z2",
    "cat": "run",
-   "t": "Tirada llarga suau 55′",
-   "min": 55,
-   "km": 10,
+   "t": "Córrer suau 40′ + 6 rectes",
+   "min": 44,
+   "km": 7.5,
    "pace": [
     305,
     335
@@ -2557,21 +2541,25 @@
    "ord": 1,
    "k": 1,
    "fuel": "Només aigua",
-   "note": "Primera llarga del nou pla. Suau, sense mirar el ritme.",
+   "note": "Avui no hi ha hagut cursa, així que divendres torna a ser el que diu l'estructura: suau amb rectes. Suau de veritat (5:05–5:35/km); les rectes, per despertar les cames de cara al test de dimarts.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "55′ a 5:05–5:35/km, ritme de conversa"
+     "x": "40′ a 5:05–5:35/km, ritme de conversa"
+    },
+    {
+     "l": "Rectes",
+     "x": "6 × 20″ ràpides i relaxades (ritme de 5K, no esprint), amb 1′ caminant entre"
     }
    ]
   },
   {
-   "d": "2026-12-06",
+   "d": "2026-12-04",
    "type": "gym",
    "t": "Gimnàs B: tren superior i core",
    "min": 45,
    "ord": 2,
-   "note": "Després del rodatge. Sense cames: dimarts hi ha el test de 2.000 m. Tren superior per tonificar i core per mantenir la postura quan arribi el cansament a la cursa.",
+   "note": "Després del rodatge. Sense cames: dimarts hi ha el test de 2.000 m. Fa setmanes que no hi ha registre de gimnàs: tren superior i core sencers, dominades a totes les sèries.",
    "steps": [
     {
      "l": "Escalfament",
@@ -2633,7 +2621,42 @@
     }
    ],
    "k": 1,
-   "id": "s20261206g"
+   "id": "s20261204g"
+  },
+  {
+   "id": "s20261205",
+   "d": "2026-12-05",
+   "type": "rest",
+   "t": "Descans (o bici amb els col·legues)",
+   "min": 0,
+   "ord": 1,
+   "k": 1,
+   "note": "Descans de córrer. Si et ve de gust bici amb els col·legues, endavant: Z2 (res per sobre de 185 W) i màxim 2–3 h. Demà hi ha la llarga i dimarts el test."
+  },
+  {
+   "id": "s20261206",
+   "d": "2026-12-06",
+   "type": "run",
+   "z": "z2",
+   "cat": "run",
+   "t": "Tirada llarga suau 55′",
+   "min": 55,
+   "km": 10,
+   "pace": [
+    305,
+    335
+   ],
+   "tssH": 55,
+   "ord": 1,
+   "k": 1,
+   "fuel": "Només aigua",
+   "note": "Primera llarga del nou pla. Suau, sense mirar el ritme. El gimnàs B s'ha fet divendres: avui només córrer. Dimarts, test de 2.000 m.",
+   "steps": [
+    {
+     "l": "Sessió",
+     "x": "55′ a 5:05–5:35/km, ritme de conversa"
+    }
+   ]
   },
   {
    "d": "2026-12-07",
@@ -6762,6 +6785,10 @@
   {
    "date": "2026-12-02",
    "text": "Canvi de rumb: tot per la mitja. 5 dies de córrer (dt sèries, dc suau, dj tempo, dv suau amb rectes, dg llarga), dilluns descans i dissabte descans o bici amb els col·legues en Z2 si et ve de gust. La bici ja no és obligatòria. Volum: de ~40 km aquesta setmana a 60–65 km al pic (gener i febrer). Demà 40′ suaus + 6 rectes i gimnàs A."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Avui no hi ha cursa a Strava: el suau amb rectes i el gimnàs A no s'han fet. No passa res: portes 3 rodatges seguits (22 km, ≈ 127 TSS en 7 dies) i vas fresc. Divendres torna el suau de 40′ amb 6 rectes i el gimnàs B (sense cames). Dissabte descans o bici Z2, diumenge llarga de 55′ i dilluns descans. Dimarts, test de 2.000 m: arriba-hi amb les cames noves."
   }
  ],
  "goals": [

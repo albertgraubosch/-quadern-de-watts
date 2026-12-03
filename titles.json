@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "about": "Títols per a Strava. 'byDay': 5 frases fetes a mida per a l'activitat d'aquell dia (surten primer). 'phrases': banc general amb etiquetes (ride, run, gym, long, short, hard, easy, climb, morning, night, weekend, sunday, monday, weekday, rest, group, solo, pr); una frase només surt si l'activitat compleix totes les seves etiquetes. 'topical': actualitat amb dates (from/to).",
  "byDay": {
-  "2026-11-18": [
-   "Els maquinistes de Rodalies endureixen el conflicte amb Renfe; jo he endurit la Z2 fins a Osor.",
-   "Campanya del 29-N: prometia 1h30 suau i n'he fet 2h20. Com qualsevol programa electoral.",
-   "Selló enrere i manillar avall: l'única cosa que s'ha reposicionat de debò aquesta setmana.",
-   "Rodalies no arriba mai a l'hora. Jo tampoc, però com a mínim porto 674 metres a les cames.",
-   "Vot per correu: el pla deia Z2 i les cames han votat Brunyola a fons."
-  ],
   "2026-11-19": [
    "Cara a cara Sánchez–Feijóo a deu dies del 29-N; el meu era pla contra cames i han guanyat les cames.",
    "Dia de descans i 36 PR: més promeses incomplertes que en un debat electoral.",
