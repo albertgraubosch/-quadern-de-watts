@@ -1,6 +1,6 @@
 {
- "version": 80,
- "updated": "2026-12-03T20:50",
+ "version": 81,
+ "updated": "2026-12-04T21:00",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2551,7 +2551,9 @@
      "l": "Rectes",
      "x": "6 × 20″ ràpides i relaxades (ritme de 5K, no esprint), amb 1′ caminant entre"
     }
-   ]
+   ],
+   "doneT": "Córrer suau 7,9 km + rectes",
+   "doneNote": "7,85 km de Salt al Barri Vell en 41′45″ en moviment a 5:19/km, pla (12 m). Suau de veritat i 6 rectes curtes a 15–20 km/h. Unes 6′ d'aturades pel centre."
   },
   {
    "d": "2026-12-04",
@@ -2631,7 +2633,7 @@
    "min": 0,
    "ord": 1,
    "k": 1,
-   "note": "Descans de córrer. Si et ve de gust bici amb els col·legues, endavant: Z2 (res per sobre de 185 W) i màxim 2–3 h. Demà hi ha la llarga i dimarts el test."
+   "note": "Descans de córrer. Si el gimnàs B d'avui no s'ha pogut fer, el pots fer avui: només tren superior i core, res de cames. Si et ve de gust bici amb els col·legues, endavant: Z2 (res per sobre de 185 W) i màxim 2–3 h. Demà hi ha la llarga i dimarts el test."
   },
   {
    "id": "s20261206",
@@ -6789,6 +6791,10 @@
   {
    "date": "2026-12-03",
    "text": "Avui no hi ha cursa a Strava: el suau amb rectes i el gimnàs A no s'han fet. No passa res: portes 3 rodatges seguits (22 km, ≈ 127 TSS en 7 dies) i vas fresc. Divendres torna el suau de 40′ amb 6 rectes i el gimnàs B (sense cames). Dissabte descans o bici Z2, diumenge llarga de 55′ i dilluns descans. Dimarts, test de 2.000 m: arriba-hi amb les cames noves."
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Bon rodatge: 7,85 km a 5:19/km, suau de veritat, i les 6 rectes fetes curtes i vives (15–20 km/h). Setmana: 4 rodatges, 29,9 km i ≈ 150 TSS, sense res de qualitat: arribes fresc al test. El gimnàs B no surt registrat; si no l'has fet, dissabte només tren superior i core. Diumenge llarga de 55′ suau, dilluns descans i dimarts 2.000 m a tope: primer km a 3:35–3:40 i el segon, buida."
   }
  ],
  "goals": [

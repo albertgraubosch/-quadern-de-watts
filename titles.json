@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "about": "Títols per a Strava. 'byDay': 5 frases fetes a mida per a l'activitat d'aquell dia (surten primer). 'phrases': banc general amb etiquetes (ride, run, gym, long, short, hard, easy, climb, morning, night, weekend, sunday, monday, weekday, rest, group, solo, pr); una frase només surt si l'activitat compleix totes les seves etiquetes. 'topical': actualitat amb dates (from/to).",
  "byDay": {
-  "2026-11-19": [
-   "Cara a cara Sánchez–Feijóo a deu dies del 29-N; el meu era pla contra cames i han guanyat les cames.",
-   "Dia de descans i 36 PR: més promeses incomplertes que en un debat electoral.",
-   "Nogueras nega suport a Feijóo; jo nego que avui toqués descans.",
-   "Tensió al debat del 29-N i tensió a les cames: deu minuts per sobre de l'FTP el dia de descans.",
-   "Sortida a les 7:51 el dia de descans: abans del debat, jo ja havia fet campanya per tot el Gironès."
-  ],
   "2026-11-20": [
    "Recuperant. Els dits dels peus, no.",
    "Z2 i nas congelat.",
@@ -50,6 +43,13 @@
    "Les pintures de Sijena tornen a casa. La bici, paciència: dijous la trec del museu.",
    "Al PSOE volen successor en 90 dies. Jo he trobat el tomàquet en 42 minuts.",
    "Esforç 1 sobre 10: Inditex factura 10.769 milions i jo, un pa amb tomàquet."
+  ],
+  "2026-12-04": [
+   "KLM retalla 92 vols per falta d'avions. Jo n'he fet 6 de curtets, rectes i sense escales.",
+   "Per al TJUE, la pregunta del TSJC és manifestament inadmissible. Córrer pel Carrer Nou a l'hora de dinar, també.",
+   "El Parlament demana un acord de país per l'escola catalana. Jo només en demano un amb les cames fins dimarts.",
+   "La UE reubicarà 30.000 persones el 2027. Jo m'he reubicat de Salt a la Lleona en 7,85 km.",
+   "Catalunya vol protegir els arrossars del Delta. Jo protegeixo les cames: dimarts hi ha test de 2.000 m."
   ]
  },
  "phrases": [
