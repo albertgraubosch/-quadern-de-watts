@@ -1,6 +1,6 @@
 {
- "version": 81,
- "updated": "2026-12-04T21:00",
+ "version": 82,
+ "updated": "2026-12-05T21:00",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2633,7 +2633,9 @@
    "min": 0,
    "ord": 1,
    "k": 1,
-   "note": "Descans de córrer. Si el gimnàs B d'avui no s'ha pogut fer, el pots fer avui: només tren superior i core, res de cames. Si et ve de gust bici amb els col·legues, endavant: Z2 (res per sobre de 185 W) i màxim 2–3 h. Demà hi ha la llarga i dimarts el test."
+   "note": "Descans de córrer. Si el gimnàs B d'avui no s'ha pogut fer, el pots fer avui: només tren superior i core, res de cames. Si et ve de gust bici amb els col·legues, endavant: Z2 (res per sobre de 185 W) i màxim 2–3 h. Demà hi ha la llarga i dimarts el test.",
+   "doneT": "Bici amb la grupeta 3h44",
+   "doneNote": "Fora del pla (descans o bici opcional): 82,4 km des de Salt, 1.134 m (pujada llarga de 726 m), 3h44 en moviment i unes 2 h d'aturades. Sense dades de potenciòmetre (Strava n'estima 128 W): ≈ 150 TSS estimats. Segona meitat més ràpida (23,4 vs 21,7 km/h)."
   },
   {
    "id": "s20261206",
@@ -2652,11 +2654,11 @@
    "ord": 1,
    "k": 1,
    "fuel": "Només aigua",
-   "note": "Primera llarga del nou pla. Suau, sense mirar el ritme. El gimnàs B s'ha fet divendres: avui només córrer. Dimarts, test de 2.000 m.",
+   "note": "Primera llarga del nou pla, després de 3h44 de bici dissabte. Suau de veritat, a 5:15–5:35/km, sense mirar el ritme. Si a la mitja hora les cames pesen, talla a 45′: dimarts hi ha el test de 2.000 m i això mana.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "55′ a 5:05–5:35/km, ritme de conversa"
+     "x": "55′ a 5:15–5:35/km, ritme de conversa. Si les cames pesen al 30′, acaba al 45′"
     }
    ]
   },
@@ -6795,6 +6797,10 @@
   {
    "date": "2026-12-04",
    "text": "Bon rodatge: 7,85 km a 5:19/km, suau de veritat, i les 6 rectes fetes curtes i vives (15–20 km/h). Setmana: 4 rodatges, 29,9 km i ≈ 150 TSS, sense res de qualitat: arribes fresc al test. El gimnàs B no surt registrat; si no l'has fet, dissabte només tren superior i core. Diumenge llarga de 55′ suau, dilluns descans i dimarts 2.000 m a tope: primer km a 3:35–3:40 i el segon, buida."
+  },
+  {
+   "date": "2026-12-05",
+   "text": "Bona sortida amb la grupeta: 82 km i 1.134 m en 3h44 (més 2 h d'aturades), i la segona meitat més ràpida (23,4 vs 21,7 km/h). Avui no hi ha dades de potenciòmetre: estimo ≈ 150 TSS. Setmana: ≈ 325 TSS i TSB ≈ −13, res preocupant. Demà la llarga de 55′ es manté, però suau de veritat (5:15–5:35); si al 30′ les cames pesen, talla a 45′. Dilluns descans i dimarts, test de 2.000 m."
   }
  ],
  "goals": [

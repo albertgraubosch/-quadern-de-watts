@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05T21:00",
  "about": "Títols per a Strava. 'byDay': 5 frases fetes a mida per a l'activitat d'aquell dia (surten primer). 'phrases': banc general amb etiquetes (ride, run, gym, long, short, hard, easy, climb, morning, night, weekend, sunday, monday, weekday, rest, group, solo, pr); una frase només surt si l'activitat compleix totes les seves etiquetes. 'topical': actualitat amb dates (from/to).",
  "byDay": {
-  "2026-11-20": [
-   "Recuperant. Els dits dels peus, no.",
-   "Z2 i nas congelat.",
-   "Suau per fora, gelat per dins.",
-   "Tres capes i zero dignitat.",
-   "Recuperació amb 5 PR. Ho sento."
-  ],
   "2026-11-23": [
    "Primer km a 5:45, l'últim a 5:21: remuntada de manual, com el Barça davant el Villarreal.",
    "El rodet s'ha quedat a la banqueta. Pocs minuts, molt rendiment: soc el Carlos Espí del running.",
@@ -50,6 +43,13 @@
    "El Parlament demana un acord de país per l'escola catalana. Jo només en demano un amb les cames fins dimarts.",
    "La UE reubicarà 30.000 persones el 2027. Jo m'he reubicat de Salt a la Lleona en 7,85 km.",
    "Catalunya vol protegir els arrossars del Delta. Jo protegeixo les cames: dimarts hi ha test de 2.000 m."
+  ],
+  "2026-12-05": [
+   "Feijóo no parla anglès i jo encara no parlo gravel. Els Reis ja estan avisats.",
+   "Estocolm encén 19 instal·lacions pels 125 anys del Nobel. Jo he encès 1.134 metres de desnivell a 7 graus.",
+   "Vigília de Sant Nicolau: a Txèquia surten dimonis i segadores; a Salt, una grupeta demanant una gravel.",
+   "3h44 pedalant i quasi dues hores aturats: el Krillion té sis milions de jugadors diaris i nosaltres, la parada de cafè més llarga d'Europa.",
+   "Qatar voldria esborrar el 2026 de la memòria. Jo només els 1.134 metres de les cames, que demà hi ha llarga."
   ]
  },
  "phrases": [
