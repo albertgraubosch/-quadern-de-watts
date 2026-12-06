@@ -1,6 +1,6 @@
 {
- "version": 82,
- "updated": "2026-12-05T21:00",
+ "version": 83,
+ "updated": "2026-12-06T21:45",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2660,14 +2660,16 @@
      "l": "Sessió",
      "x": "55′ a 5:15–5:35/km, ritme de conversa. Si les cames pesen al 30′, acaba al 45′"
     }
-   ]
+   ],
+   "doneT": "No fet",
+   "doneNote": "Cap cursa a Strava a les 21:45. No es recupera: dilluns descans i dimarts el test, amb les cames fresques."
   },
   {
    "d": "2026-12-07",
    "type": "rest",
    "t": "Descans",
    "min": 0,
-   "note": "Descans.",
+   "note": "Descans total. Demà test de 2.000 m: sopa bé, dorm bé i res de cames al gimnàs.",
    "ord": 1,
    "k": 1,
    "id": "s20261207"
@@ -2980,7 +2982,7 @@
    "tssH": 55,
    "ord": 1,
    "fuel": "Només aigua",
-   "note": "La primera llarga: 60′ suaus. Si a partir del 45′ notes el soli o el genoll, para i camina.",
+   "note": "La primera llarga del bloc: 65′ suaus, sense mirar el ritme. Si a partir del 45′ notes el soli o el genoll, para i camina.",
    "steps": [
     {
      "l": "Sessió",
@@ -6801,6 +6803,10 @@
   {
    "date": "2026-12-05",
    "text": "Bona sortida amb la grupeta: 82 km i 1.134 m en 3h44 (més 2 h d'aturades), i la segona meitat més ràpida (23,4 vs 21,7 km/h). Avui no hi ha dades de potenciòmetre: estimo ≈ 150 TSS. Setmana: ≈ 325 TSS i TSB ≈ −13, res preocupant. Demà la llarga de 55′ es manté, però suau de veritat (5:15–5:35); si al 30′ les cames pesen, talla a 45′. Dilluns descans i dimarts, test de 2.000 m."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Avui la llarga de 55′ no surt a Strava. No passa res i no la recuperem: després de les 3h44 de bici d'ahir, arribar fresc al test és el que compta. Setmana: 4 rodatges (29,9 km) + bici, ≈ 325 TSS, i amb dos dies sense córrer el TSB passa a positiu. Dilluns descans total. Dimarts 2.000 m: 15′ d'escalfament, primer km a 3:35–3:40 i el segon, buida. Amb el temps fixo els ritmes del bloc."
   }
  ],
  "goals": [
