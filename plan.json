@@ -1,6 +1,6 @@
 {
- "version": 83,
- "updated": "2026-12-06T21:45",
+ "version": 84,
+ "updated": "2026-12-07T21:30",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2672,7 +2672,9 @@
    "note": "Descans total. Demà test de 2.000 m: sopa bé, dorm bé i res de cames al gimnàs.",
    "ord": 1,
    "k": 1,
-   "id": "s20261207"
+   "id": "s20261207",
+   "doneT": "Descans",
+   "doneNote": "Descans total abans del test de 2.000 m."
   },
   {
    "d": "2026-12-08",
@@ -6807,6 +6809,10 @@
   {
    "date": "2026-12-06",
    "text": "Avui la llarga de 55′ no surt a Strava. No passa res i no la recuperem: després de les 3h44 de bici d'ahir, arribar fresc al test és el que compta. Setmana: 4 rodatges (29,9 km) + bici, ≈ 325 TSS, i amb dos dies sense córrer el TSB passa a positiu. Dilluns descans total. Dimarts 2.000 m: 15′ d'escalfament, primer km a 3:35–3:40 i el segon, buida. Amb el temps fixo els ritmes del bloc."
+  },
+  {
+   "date": "2026-12-07",
+   "text": "Dilluns de descans total, com tocava: cap activitat. Últims 7 dies: 3 rodatges (22,6 km) + 82 km de bici, ≈ 280 TSS, i amb dos dies sense res el TSB és clarament positiu: arribes fresc. Demà, test de 2.000 m: 15′ d'escalfament amb rectes, primer km a 3:35–3:40 i el segon, buida. Apunta el temps exacte. Amb aquest temps fixo els ritmes de les sèries del bloc. Gimnàs A a la tarda, cames amb poc volum."
   }
  ],
  "goals": [
