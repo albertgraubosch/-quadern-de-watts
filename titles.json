@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-05T21:00",
+ "updated": "2026-12-08T21:45",
  "about": "Títols per a Strava. 'byDay': 5 frases fetes a mida per a l'activitat d'aquell dia (surten primer). 'phrases': banc general amb etiquetes (ride, run, gym, long, short, hard, easy, climb, morning, night, weekend, sunday, monday, weekday, rest, group, solo, pr); una frase només surt si l'activitat compleix totes les seves etiquetes. 'topical': actualitat amb dates (from/to).",
  "byDay": {
-  "2026-11-23": [
-   "Primer km a 5:45, l'últim a 5:21: remuntada de manual, com el Barça davant el Villarreal.",
-   "El rodet s'ha quedat a la banqueta. Pocs minuts, molt rendiment: soc el Carlos Espí del running.",
-   "9,4 km a ritme de conversa, que per parlar de remuntades sempre hi ha temps.",
-   "El Màlaga encara busca la primera victòria. Jo ja tinc la del dilluns.",
-   "Al descans perdia 0-2 contra el sofà. He acabat guanyant 3-2."
-  ],
   "2026-11-24": [
    "Brussel·les vol retallar un 32 % els dies de pesca. Jo he retallat el 100 % del sweet spot.",
    "La Cubana s'endú vuit Butaques amb «L'amor venia amb taxi». Jo, cap watt: la bici venia amb sabatilles.",
@@ -50,6 +43,13 @@
    "Vigília de Sant Nicolau: a Txèquia surten dimonis i segadores; a Salt, una grupeta demanant una gravel.",
    "3h44 pedalant i quasi dues hores aturats: el Krillion té sis milions de jugadors diaris i nosaltres, la parada de cafè més llarga d'Europa.",
    "Qatar voldria esborrar el 2026 de la memòria. Jo només els 1.134 metres de les cames, que demà hi ha llarga."
+  ],
+  "2026-12-08": [
+   "Avui tocava test de 2.000 m. N'he fet 103.800, per excés de zel.",
+   "Pont de la Puríssima: 104 km i el Wahoo també ha fet festa, no ha guardat res.",
+   "Escalfament per al Barça-City de la nit: quatre hores de rodatge sense VAR ni dades.",
+   "El Girona va guanyar 2-0 al Valladolid sense brillar. Jo, 104 km sense ni un watt registrat.",
+   "Si no és a Strava no ha passat. Per això l'he apuntat a mà, com els d'abans."
   ]
  },
  "phrases": [

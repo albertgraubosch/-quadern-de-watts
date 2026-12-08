@@ -1,6 +1,6 @@
 {
- "version": 84,
- "updated": "2026-12-07T21:30",
+ "version": 85,
+ "updated": "2026-12-08T21:45",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2717,7 +2717,9 @@
    "pace": [
     305,
     335
-   ]
+   ],
+   "doneT": "No fet: bici de 104 km",
+   "doneNote": "El test de 2.000 m no s'ha fet. Fora del pla: bici de 103,8 km en 3h52 (26,8 km/h), entrada a mà perquè el Wahoo no l'ha guardat: sense potència ni desnivell. ≈ 190 TSS estimats."
   },
   {
    "d": "2026-12-08",
@@ -2797,9 +2799,9 @@
    "type": "run",
    "z": "z2",
    "cat": "run",
-   "t": "Córrer suau 45′",
-   "min": 45,
-   "km": 8.5,
+   "t": "Córrer suau 40′",
+   "min": 40,
+   "km": 7.5,
    "pace": [
     305,
     335
@@ -2808,11 +2810,11 @@
    "ord": 1,
    "k": 1,
    "fuel": "Només aigua",
-   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
+   "note": "Venim de 3h52 de bici: cames de ciclista, no de corredor. 40′ molt suaus a 5:15–5:35/km. Si dijous fem el test, avui res de rectes.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "45′ a 5:05–5:35/km, ritme de conversa"
+     "x": "40′ a 5:15–5:35/km, ritme de conversa"
     }
    ]
   },
@@ -2842,7 +2844,7 @@
    "key": false,
    "ord": 1,
    "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Primer contacte amb el ritme. Ha de semblar fàcil.",
+   "note": "Primer contacte amb el ritme. Ha de semblar fàcil. Proposta pendent: fer-hi el test de 2.000 m en lloc d'aquesta sessió (parlem-ne).",
    "steps": [
     {
      "l": "Escalfament",
@@ -6813,6 +6815,10 @@
   {
    "date": "2026-12-07",
    "text": "Dilluns de descans total, com tocava: cap activitat. Últims 7 dies: 3 rodatges (22,6 km) + 82 km de bici, ≈ 280 TSS, i amb dos dies sense res el TSB és clarament positiu: arribes fresc. Demà, test de 2.000 m: 15′ d'escalfament amb rectes, primer km a 3:35–3:40 i el segon, buida. Apunta el temps exacte. Amb aquest temps fixo els ritmes de les sèries del bloc. Gimnàs A a la tarda, cames amb poc volum."
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Avui tocava el test de 2.000 m i ha sortit una bici de 104 km en 3h52 (26,8 km/h), apuntada a mà: el Wahoo no l'ha guardat, així que sense watts. L'estimo en ≈ 190 TSS. Últims 7 dies: 2 rodatges + 186 km de bici, ≈ 430 TSS. Demà, només 40′ molt suaus. Proposta: el test, dijous 10 en lloc dels 6 × 1′, i les sèries del 15 amb aquell temps. Si et va bé, digues-m'ho i ho canvio."
   }
  ],
  "goals": [
