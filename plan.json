@@ -1,6 +1,6 @@
 {
- "version": 86,
- "updated": "2026-12-09T21:30",
+ "version": 87,
+ "updated": "2026-12-09T22:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2825,40 +2825,39 @@
    "type": "run",
    "z": "z3",
    "cat": "run",
-   "t": "45′ amb 6 × 1′ a 4:15",
-   "min": 45,
-   "km": 8.5,
+   "t": "3 × 3 km a 4:15",
+   "min": 60,
+   "km": 12,
    "pace": [
     305,
     335
    ],
    "work": {
-    "n": 6,
-    "dist": 0,
+    "n": 3,
+    "dist": 3000,
     "pace": [
      252,
      258
     ],
-    "rec": "1′30″ trotant",
-    "sec": 60
+    "rec": "3′"
    },
-   "tssH": 65,
-   "key": false,
+   "tssH": 70,
+   "key": true,
    "ord": 1,
-   "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Primer contacte amb el ritme. Ha de semblar fàcil: 4:15, no més ràpid. Si prefereixes fer-hi el test de 2.000 m, digues-m'ho i el canvio.",
+   "fuel": "Aigua. Menja lleuger 2–3 h abans.",
+   "note": "Amb el col·lega dels 3 × 3 km. 4:15 és el teu ritme mitjà-alt, per sota del llindar: ha de ser exigent però controlat. Regulars (4:12–4:18) i, si el tercer se't fa molt dur, para als 2. No et vagis al grup dels 800.",
    "steps": [
     {
      "l": "Escalfament",
-     "x": "15′ suau a 5:20–5:40/km"
+     "x": "15′ suau a 5:20–5:40/km + 4 rectes de 20″"
     },
     {
      "l": "Principal",
-     "x": "6 × 1′ a 4:15/km amb 1′30″ trotant. Relaxat: és per sentir el ritme, no per patir"
+     "x": "3 × 3 km a 4:12–4:18/km amb 3′ trotant entre"
     },
     {
-     "l": "Final",
-     "x": "Suau fins als 45′"
+     "l": "Tornada a la calma",
+     "x": "10′ molt suau + estiraments de bessons"
     }
    ],
    "k": 1,
@@ -6825,6 +6824,10 @@
   {
    "date": "2026-12-09",
    "text": "Avui 7,9 km en 39′43″ (5:01/km). Per a un suau, ràpid: el pla era 5:15–5:35. Primera meitat a 4:50 per uns trams a 3:20–4:00 cap al km 3–4; segona a 5:08. Millor km, 4:30. ≈ 45 TSS; últims 7 dies ≈ 430 TSS amb les dues bicis llargues. Dijous, 6 × 1′ a 4:15 relaxats, sense passar-te. El test segueix pendent: si el vols fer dijous en lloc dels 6 × 1′, digues-m'ho i ho canvio."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Canvi per demà: en lloc dels 6 × 1′, 3 × 3 km a 4:15 amb el col·lega (3′ trotant entre). És més volum de qualitat, però a un ritme per sota del teu llindar: controlat i regular, 4:12–4:18. Si el tercer et costa molt, para als 2. Res dels 800 a fons: el test de 2.000 m encara està pendent."
   }
  ],
  "goals": [
