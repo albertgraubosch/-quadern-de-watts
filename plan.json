@@ -1,6 +1,6 @@
 {
- "version": 85,
- "updated": "2026-12-08T21:45",
+ "version": 86,
+ "updated": "2026-12-09T21:30",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2816,7 +2816,9 @@
      "l": "Sessió",
      "x": "40′ a 5:15–5:35/km, ritme de conversa"
     }
-   ]
+   ],
+   "doneT": "Suau 40′",
+   "doneNote": "7,9 km en 39′43″ a 5:01/km per Girona-Salt, pla. Massa ràpid per a un suau: trams a 3:20–4:00 cap al km 3–4 i al final. 1a meitat 4:50/km, 2a 5:08. Millor km 4:30."
   },
   {
    "d": "2026-12-10",
@@ -2844,7 +2846,7 @@
    "key": false,
    "ord": 1,
    "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Primer contacte amb el ritme. Ha de semblar fàcil. Proposta pendent: fer-hi el test de 2.000 m en lloc d'aquesta sessió (parlem-ne).",
+   "note": "Primer contacte amb el ritme. Ha de semblar fàcil: 4:15, no més ràpid. Si prefereixes fer-hi el test de 2.000 m, digues-m'ho i el canvio.",
    "steps": [
     {
      "l": "Escalfament",
@@ -6819,6 +6821,10 @@
   {
    "date": "2026-12-08",
    "text": "Avui tocava el test de 2.000 m i ha sortit una bici de 104 km en 3h52 (26,8 km/h), apuntada a mà: el Wahoo no l'ha guardat, així que sense watts. L'estimo en ≈ 190 TSS. Últims 7 dies: 2 rodatges + 186 km de bici, ≈ 430 TSS. Demà, només 40′ molt suaus. Proposta: el test, dijous 10 en lloc dels 6 × 1′, i les sèries del 15 amb aquell temps. Si et va bé, digues-m'ho i ho canvio."
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Avui 7,9 km en 39′43″ (5:01/km). Per a un suau, ràpid: el pla era 5:15–5:35. Primera meitat a 4:50 per uns trams a 3:20–4:00 cap al km 3–4; segona a 5:08. Millor km, 4:30. ≈ 45 TSS; últims 7 dies ≈ 430 TSS amb les dues bicis llargues. Dijous, 6 × 1′ a 4:15 relaxats, sense passar-te. El test segueix pendent: si el vols fer dijous en lloc dels 6 × 1′, digues-m'ho i ho canvio."
   }
  ],
  "goals": [
