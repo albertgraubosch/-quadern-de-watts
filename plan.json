@@ -1,6 +1,6 @@
 {
- "version": 88,
- "updated": "2026-12-10T20:55",
+ "version": 89,
+ "updated": "2026-12-11T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2906,7 +2906,9 @@
     ],
     "rec": "3′"
    },
-   "key": true
+   "key": true,
+   "doneT": "No fet",
+   "doneNote": "Cap cursa a Strava a les 20:50. Segona clau seguida sense fer: s'elimina, no es recupera sumant volum."
   },
   {
    "d": "2026-12-11",
@@ -2986,14 +2988,14 @@
    "min": 0,
    "ord": 1,
    "k": 1,
-   "note": "Descans de córrer després de la clau de divendres. Si et ve de gust bici amb els col·legues, Z2 (res per sobre de 185 W) i màxim 2 h: demà hi ha la llarga."
+   "note": "Descans de córrer. Si et ve de gust bici amb els col·legues, Z2 (res per sobre de 185 W) i màxim 2–3 h: demà hi ha la llarga."
   },
   {
    "d": "2026-12-13",
    "type": "run",
    "z": "z2",
    "cat": "run",
-   "t": "Tirada llarga suau 65′",
+   "t": "Tirada llarga 65′ amb final progressiu",
    "min": 65,
    "km": 12,
    "pace": [
@@ -3003,11 +3005,15 @@
    "tssH": 55,
    "ord": 1,
    "fuel": "Només aigua",
-   "note": "La primera llarga del bloc: 65′ suaus, sense mirar el ritme. Divendres hi ha hagut sèries: si a partir del 45′ notes el soli o el genoll, para i camina.",
+   "note": "Primera llarga del bloc. Arribes amb tres dies sense córrer: cames fresques, però el cos ha perdut una mica el ritme. 55′ suaus i, si et trobes bé, els últims 10′ a ritme mitjà. Si notes el soli o el genoll, res de progressiu.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "65′ a 5:05–5:35/km"
+     "x": "55′ a 5:05–5:35/km, ritme de conversa"
+    },
+    {
+     "l": "Final",
+     "x": "10′ a 4:35–4:45/km, només si les cames responen"
     }
    ],
    "k": 1,
@@ -6848,6 +6854,10 @@
   {
    "date": "2026-12-10",
    "text": "Avui no hi ha cursa a Strava (20:50): els 3 × 3 km no s'han fet. Últims 7 dies ≈ 430 TSS, uns 340 de les dues bicis llargues: un 35 % per sobre del previst. No ho recuperem sumant: la clau passa a divendres com a 2 × 3 km a 4:12–4:18, i dissabte descans (o bici Z2 màx. 2 h). Diumenge, llarga de 65′ suau. El test de 2.000 m continua pendent: si el vols fer dimarts 15 en lloc dels 5 × 1 km, digues-m'ho."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Avui tampoc hi ha cursa a Strava (20:50): els 2 × 3 km no s'han fet. Com que és la segona clau seguida, l'elimino; no la sumem enlloc. Últims 7 dies ≈ 385 TSS, gairebé tot de bici. Dissabte descans o bici Z2 amb la grupeta. Diumenge, llarga de 65′: 55′ suaus i, si les cames hi són, 10′ finals a 4:35–4:45. Dimarts, 5 × 1 km a 4:05. Si vols el test de 2.000 m en lloc d'això, digues-m'ho."
   }
  ],
  "goals": [
