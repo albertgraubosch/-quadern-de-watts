@@ -1,6 +1,6 @@
 {
- "version": 89,
- "updated": "2026-12-11T20:55",
+ "version": 90,
+ "updated": "2026-12-12T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -2988,7 +2988,9 @@
    "min": 0,
    "ord": 1,
    "k": 1,
-   "note": "Descans de córrer. Si et ve de gust bici amb els col·legues, Z2 (res per sobre de 185 W) i màxim 2–3 h: demà hi ha la llarga."
+   "note": "Descans de córrer. Si et ve de gust bici amb els col·legues, Z2 (res per sobre de 185 W) i màxim 2–3 h: demà hi ha la llarga.",
+   "doneT": "Descans",
+   "doneNote": "Descans de córrer i sense bici: cap activitat a Strava a les 20:50. Cames fresques per a la llarga de diumenge."
   },
   {
    "d": "2026-12-13",
@@ -3005,7 +3007,7 @@
    "tssH": 55,
    "ord": 1,
    "fuel": "Només aigua",
-   "note": "Primera llarga del bloc. Arribes amb tres dies sense córrer: cames fresques, però el cos ha perdut una mica el ritme. 55′ suaus i, si et trobes bé, els últims 10′ a ritme mitjà. Si notes el soli o el genoll, res de progressiu.",
+   "note": "Primera llarga del bloc. Només has corregut un dia en els últims set: cames fresques, però el cos ha perdut ritme. 55′ suaus de veritat (res per sota de 5:05/km) i, si et trobes bé, els últims 10′ a ritme mitjà. Si notes el soli o el genoll, res de progressiu.",
    "steps": [
     {
      "l": "Sessió",
@@ -6858,6 +6860,10 @@
   {
    "date": "2026-12-11",
    "text": "Avui tampoc hi ha cursa a Strava (20:50): els 2 × 3 km no s'han fet. Com que és la segona clau seguida, l'elimino; no la sumem enlloc. Últims 7 dies ≈ 385 TSS, gairebé tot de bici. Dissabte descans o bici Z2 amb la grupeta. Diumenge, llarga de 65′: 55′ suaus i, si les cames hi són, 10′ finals a 4:35–4:45. Dimarts, 5 × 1 km a 4:05. Si vols el test de 2.000 m en lloc d'això, digues-m'ho."
+  },
+  {
+   "date": "2026-12-12",
+   "text": "Dissabte de descans, sense bici: perfecte. Últims 7 dies ≈ 235 TSS (190 de la bici de dimarts i 43 dels 40′ suaus): carrega baixa i cames fresques. El que falta és córrer: només un dia en una setmana. Demà, la llarga de 65′: 55′ a 5:05–5:35, sense pressa, i els últims 10′ a 4:35–4:45 només si hi ets. Dimarts, 5 × 1 km a 4:05. Ara toca constància més que ritme."
   }
  ],
  "goals": [
