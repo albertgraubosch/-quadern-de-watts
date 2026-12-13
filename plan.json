@@ -1,6 +1,6 @@
 {
- "version": 90,
- "updated": "2026-12-12T20:55",
+ "version": 91,
+ "updated": "2026-12-13T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -3019,7 +3019,9 @@
     }
    ],
    "k": 1,
-   "id": "s20261213"
+   "id": "s20261213",
+   "doneT": "No fet",
+   "doneNote": "Cap cursa a Strava a les 20:50. No es recupera: dilluns descans i dimarts sèries, amb una sèrie menys."
   },
   {
    "d": "2026-12-14",
@@ -3038,9 +3040,9 @@
    "z": "z4",
    "cat": "run",
    "key": true,
-   "t": "5 × 1 km a 4:05",
-   "min": 55,
-   "km": 10,
+   "t": "4 × 1 km a 4:05",
+   "min": 50,
+   "km": 9,
    "pace": [
     305,
     335
@@ -3049,7 +3051,7 @@
    "ord": 1,
    "k": 1,
    "work": {
-    "n": 5,
+    "n": 4,
     "dist": 1000,
     "pace": [
      242,
@@ -3058,7 +3060,7 @@
     "rec": "2′"
    },
    "fuel": "Aigua.",
-   "note": "Primeres sèries de veritat. Sense test de 2.000 m, ritmes del pla tal com estan. Regulars: l'última com la primera.",
+   "note": "Primeres sèries de veritat, però aquesta setmana només has corregut un dia: 4 en lloc de 5. Ritmes del pla, 4:02–4:08. Regulars: l'última com la primera. Si la quarta surt bé, dimarts 22 tornem a 5.",
    "steps": [
     {
      "l": "Escalfament",
@@ -3066,7 +3068,7 @@
     },
     {
      "l": "Sèries",
-     "x": "5 × 1 km a 4:02–4:08/km amb 2′ trotant"
+     "x": "4 × 1 km a 4:02–4:08/km amb 2′ trotant"
     },
     {
      "l": "Tornada a la calma",
@@ -3329,9 +3331,9 @@
    "type": "run",
    "z": "z2",
    "cat": "run",
-   "t": "Tirada llarga suau 75′",
-   "min": 75,
-   "km": 14,
+   "t": "Tirada llarga suau 65′",
+   "min": 65,
+   "km": 12,
    "pace": [
     305,
     335
@@ -3339,11 +3341,11 @@
    "tssH": 55,
    "ord": 1,
    "fuel": "Només aigua",
-   "note": "Suau de veritat: si et costa parlar, vas massa ràpid. El 80 % dels km del pla són així.",
+   "note": "La llarga que no s'ha fet aquest diumenge. Primer consolidem 65′ suaus; els 75′ vindran quan n'hagis fet una. Si et costa parlar, vas massa ràpid.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "75′ a 5:05–5:35/km"
+     "x": "65′ a 5:05–5:35/km, ritme de conversa"
     }
    ],
    "k": 1,
@@ -6864,6 +6866,10 @@
   {
    "date": "2026-12-12",
    "text": "Dissabte de descans, sense bici: perfecte. Últims 7 dies ≈ 235 TSS (190 de la bici de dimarts i 43 dels 40′ suaus): carrega baixa i cames fresques. El que falta és córrer: només un dia en una setmana. Demà, la llarga de 65′: 55′ a 5:05–5:35, sense pressa, i els últims 10′ a 4:35–4:45 només si hi ets. Dimarts, 5 × 1 km a 4:05. Ara toca constància més que ritme."
+  },
+  {
+   "date": "2026-12-13",
+   "text": "Avui no hi ha cursa a Strava (20:50): la llarga de 65′ no s'ha fet. Aquesta setmana: 1 dia de córrer (7,9 km) i ≈ 235 TSS, quasi tot de la bici de dimarts. No ho recuperem. Dimarts, 4 × 1 km a 4:02–4:08 en lloc de 5; diumenge 20, llarga de 65′ en lloc de 75′. Queden 11 setmanes: el que ara mana és sortir 4–5 dies. Si el pla de 5 dies no t'encaixa, el passem a 4 i el parlem."
   }
  ],
  "goals": [
