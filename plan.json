@@ -1,6 +1,6 @@
 {
- "version": 91,
- "updated": "2026-12-13T20:55",
+ "version": 92,
+ "updated": "2026-12-14T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -3031,7 +3031,9 @@
    "note": "Descans.",
    "ord": 1,
    "k": 1,
-   "id": "s20261214"
+   "id": "s20261214",
+   "doneT": "Descans",
+   "doneNote": "Descans complet: cap activitat a Strava a les 20:50. Cames fresques per a les sèries de demà."
   },
   {
    "id": "s20261215",
@@ -3060,7 +3062,7 @@
     "rec": "2′"
    },
    "fuel": "Aigua.",
-   "note": "Primeres sèries de veritat, però aquesta setmana només has corregut un dia: 4 en lloc de 5. Ritmes del pla, 4:02–4:08. Regulars: l'última com la primera. Si la quarta surt bé, dimarts 22 tornem a 5.",
+   "note": "Fa 5 dies que no corres: 4 sèries en lloc de 5 i ritmes del pla, 4:02–4:08. Escalfa bé, que el cos no està rodat. Regulars: l'última com la primera. Si la quarta surt bé, dimarts 22 tornem a 5.",
    "steps": [
     {
      "l": "Escalfament",
@@ -6870,6 +6872,10 @@
   {
    "date": "2026-12-13",
    "text": "Avui no hi ha cursa a Strava (20:50): la llarga de 65′ no s'ha fet. Aquesta setmana: 1 dia de córrer (7,9 km) i ≈ 235 TSS, quasi tot de la bici de dimarts. No ho recuperem. Dimarts, 4 × 1 km a 4:02–4:08 en lloc de 5; diumenge 20, llarga de 65′ en lloc de 75′. Queden 11 setmanes: el que ara mana és sortir 4–5 dies. Si el pla de 5 dies no t'encaixa, el passem a 4 i el parlem."
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Dilluns de descans, cap activitat: correcte. Últims 7 dies ≈ 233 TSS (190 de la bici del dia 8 i 43 dels 7,9 km del dia 9). Demà la bici surt de la finestra i la fatiga baixa molt: arribes fresc. Fa 5 dies que no corres, per això demà fem 4 × 1 km a 4:02–4:08 i no 5. Escalfa 15′ de veritat. Després, gimnàs A amb poc pes de cames. Aquesta setmana l'objectiu és senzill: córrer els 5 dies del pla."
   }
  ],
  "goals": [
