@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-08T21:45",
+ "updated": "2026-12-15T20:55",
  "about": "Títols per a Strava. 'byDay': 5 frases fetes a mida per a l'activitat d'aquell dia (surten primer). 'phrases': banc general amb etiquetes (ride, run, gym, long, short, hard, easy, climb, morning, night, weekend, sunday, monday, weekday, rest, group, solo, pr); una frase només surt si l'activitat compleix totes les seves etiquetes. 'topical': actualitat amb dates (from/to).",
  "byDay": {
-  "2026-11-30": [
-   "Cyber Monday: tothom rebaixant preus i jo rebaixant el ritme a 5:15.",
-   "El pla deia descans. He trobat 7,3 km d'oferta de Cyber Monday i no m'he pogut resistir.",
-   "Sant Andreu, patró dels pescadors. Jo avui només he pescat 7 km plans.",
-   "Demà comença desembre i jo ja he obert la primera finestreta del calendari d'advent.",
-   "Zero metres de desnivell: l'única cosa plana d'aquest final de novembre."
-  ],
   "2026-12-01": [
    "Grifols canvia de conseller delegat i jo de pla: les sèries de bici, per dijous.",
    "Lagarde diu que la zona euro creixerà més del previst. El meu ritme no: 5:20 i gràcies.",
@@ -50,6 +43,13 @@
    "Raphinha la va enganxar al 78′. Jo, al km 3, també m'he cregut extrem del Barça.",
    "El Girona guanya a Segona i jo també: la segona meitat, a 5:08, com mana el pla.",
    "Rodatge suau, deia el pla. Després del Barça-City, les cames han demanat ritme de Champions."
+  ],
+  "2026-12-14": [
+   "El Barça en porta deu de seguides. Jo, un dilluns de descans, n'he fet una de més.",
+   "Sis gols a la Rosaleda sense Lamine ni Pedri. Sis quilòmetres sense pla ni permís.",
+   "Onze punts d'avantatge sobre el Madrid. Jo, cap sobre el coach: dilluns era descans.",
+   "El Màlaga sense guanyar i jo sense pressa: 5:26 i a sopar.",
+   "Fermín en va fer dos abans del descans. Jo n'he fet un de dilluns, sense descans."
   ]
  },
  "phrases": [

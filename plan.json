@@ -1,6 +1,6 @@
 {
- "version": 92,
- "updated": "2026-12-14T20:55",
+ "version": 93,
+ "updated": "2026-12-15T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -3032,12 +3032,22 @@
    "ord": 1,
    "k": 1,
    "id": "s20261214",
-   "doneT": "Descans",
-   "doneNote": "Descans complet: cap activitat a Strava a les 20:50. Cames fresques per a les sèries de demà."
+   "doneT": "Córrer suau 34′",
+   "doneNote": "Fora del pla: 6,25 km a 5:26/km pel pla de Girona, 21 m de desnivell. Suau de veritat i regular (5:12–5:35 per km)."
   },
   {
    "id": "s20261215",
    "d": "2026-12-15",
+   "type": "rest",
+   "t": "Descans (sèries a dimecres)",
+   "min": 0,
+   "ord": 1,
+   "k": 1,
+   "note": "Les 4 × 1 km i el gimnàs A passen a demà."
+  },
+  {
+   "id": "s20261216",
+   "d": "2026-12-16",
    "type": "run",
    "z": "z4",
    "cat": "run",
@@ -3062,7 +3072,7 @@
     "rec": "2′"
    },
    "fuel": "Aigua.",
-   "note": "Fa 5 dies que no corres: 4 sèries en lloc de 5 i ritmes del pla, 4:02–4:08. Escalfa bé, que el cos no està rodat. Regulars: l'última com la primera. Si la quarta surt bé, dimarts 22 tornem a 5.",
+   "note": "Passada de dimarts a dimecres. Dilluns vas fer 34′ suaus, així que el cos ja s'ha despertat: 4 sèries a 4:02–4:08. Regulars: l'última com la primera. Si la quarta surt bé, dimarts 22 tornem a 5.",
    "steps": [
     {
      "l": "Escalfament",
@@ -3079,7 +3089,7 @@
    ]
   },
   {
-   "d": "2026-12-15",
+   "d": "2026-12-16",
    "type": "gym",
    "t": "Gimnàs A: cames per córrer + tren superior",
    "min": 50,
@@ -3151,13 +3161,13 @@
    "id": "s20261215g"
   },
   {
-   "id": "s20261216",
-   "d": "2026-12-16",
+   "id": "s20261217",
+   "d": "2026-12-17",
    "type": "run",
    "z": "z2",
    "cat": "run",
-   "t": "Córrer suau 45′",
-   "min": 45,
+   "t": "Córrer suau 45′ + 6 rectes",
+   "min": 48,
    "km": 8.5,
    "pace": [
     305,
@@ -3167,16 +3177,20 @@
    "ord": 1,
    "k": 1,
    "fuel": "Només aigua",
-   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
+   "note": "Suau de veritat després de les sèries. Les rectes, relaxades.",
    "steps": [
     {
      "l": "Sessió",
      "x": "45′ a 5:05–5:35/km, ritme de conversa"
+    },
+    {
+     "l": "Rectes",
+     "x": "6 × 20″ ràpides i relaxades (ritme de 5K), amb 1′ caminant entre"
     }
    ]
   },
   {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "type": "run",
    "z": "z3",
    "cat": "run",
@@ -3201,7 +3215,7 @@
    "key": false,
    "ord": 1,
    "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Ritme de cursa en dosis petites.",
+   "note": "Ritme de cursa en dosis petites. Passa a divendres per no ajuntar-la amb les sèries; dissabte descans i diumenge la llarga.",
    "steps": [
     {
      "l": "Escalfament",
@@ -3217,36 +3231,7 @@
     }
    ],
    "k": 1,
-   "id": "s20261217"
-  },
-  {
-   "id": "s20261218",
-   "d": "2026-12-18",
-   "type": "run",
-   "z": "z2",
-   "cat": "run",
-   "t": "Córrer suau 40′ + 8 rectes",
-   "min": 44,
-   "km": 7.5,
-   "pace": [
-    305,
-    335
-   ],
-   "tssH": 55,
-   "ord": 1,
-   "k": 1,
-   "fuel": "Només aigua",
-   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
-   "steps": [
-    {
-     "l": "Sessió",
-     "x": "40′ a 5:05–5:35/km, ritme de conversa"
-    },
-    {
-     "l": "Rectes",
-     "x": "8 × 20″ ràpides i relaxades (ritme de 5K, no esprint), amb 1′ caminant entre"
-    }
-   ]
+   "id": "s20261218"
   },
   {
    "d": "2026-12-18",
@@ -6876,6 +6861,10 @@
   {
    "date": "2026-12-14",
    "text": "Dilluns de descans, cap activitat: correcte. Últims 7 dies ≈ 233 TSS (190 de la bici del dia 8 i 43 dels 7,9 km del dia 9). Demà la bici surt de la finestra i la fatiga baixa molt: arribes fresc. Fa 5 dies que no corres, per això demà fem 4 × 1 km a 4:02–4:08 i no 5. Escalfa 15′ de veritat. Després, gimnàs A amb poc pes de cames. Aquesta setmana l'objectiu és senzill: córrer els 5 dies del pla."
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Ahir vas sortir a córrer després de la revisió: 6,25 km a 5:26, 34′ suaus i regulars. Bé, tot i ser dia de descans. Avui, a les 20:50, no hi ha sèries a Strava: les 4 × 1 km a 4:02–4:08 i el gimnàs A passen a demà. Dijous suau 45′ + rectes, divendres 5 × 2′ a 4:10, dissabte descans, diumenge 65′. Últims 7 dies ≈ 80 TSS: estàs fresc. Si ja les has fet aquest vespre, demà ho quadro."
   }
  ],
  "goals": [
