@@ -1,6 +1,6 @@
 {
- "version": 93,
- "updated": "2026-12-15T20:55",
+ "version": 94,
+ "updated": "2026-12-16T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -3046,8 +3046,18 @@
    "note": "Les 4 × 1 km i el gimnàs A passen a demà."
   },
   {
-   "id": "s20261216",
+   "id": "s20261216r",
    "d": "2026-12-16",
+   "type": "rest",
+   "t": "Descans (sèries a dijous)",
+   "min": 0,
+   "ord": 1,
+   "k": 1,
+   "note": "Les 4 × 1 km i el gimnàs A passen a demà."
+  },
+  {
+   "id": "s20261216",
+   "d": "2026-12-17",
    "type": "run",
    "z": "z4",
    "cat": "run",
@@ -3072,7 +3082,7 @@
     "rec": "2′"
    },
    "fuel": "Aigua.",
-   "note": "Passada de dimarts a dimecres. Dilluns vas fer 34′ suaus, així que el cos ja s'ha despertat: 4 sèries a 4:02–4:08. Regulars: l'última com la primera. Si la quarta surt bé, dimarts 22 tornem a 5.",
+   "note": "Segona vegada que es mouen. Dijous, sense excuses: 4 sèries a 4:02–4:08, regulars, l'última com la primera. Escalfa 15′ de veritat. Si la quarta surt bé, dimarts 22 tornem a 5.",
    "steps": [
     {
      "l": "Escalfament",
@@ -3089,7 +3099,7 @@
    ]
   },
   {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "type": "gym",
    "t": "Gimnàs A: cames per córrer + tren superior",
    "min": 50,
@@ -3162,7 +3172,7 @@
   },
   {
    "id": "s20261217",
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "type": "run",
    "z": "z2",
    "cat": "run",
@@ -3177,7 +3187,7 @@
    "ord": 1,
    "k": 1,
    "fuel": "Només aigua",
-   "note": "Suau de veritat després de les sèries. Les rectes, relaxades.",
+   "note": "Suau de veritat l'endemà de les sèries. Els 5 × 2′ a 4:10 d'aquesta setmana s'eliminen: no s'acumulen dues qualitats seguides.",
    "steps": [
     {
      "l": "Sessió",
@@ -3188,50 +3198,6 @@
      "x": "6 × 20″ ràpides i relaxades (ritme de 5K), amb 1′ caminant entre"
     }
    ]
-  },
-  {
-   "d": "2026-12-18",
-   "type": "run",
-   "z": "z3",
-   "cat": "run",
-   "t": "50′ amb 5 × 2′ a 4:10",
-   "min": 50,
-   "km": 9.5,
-   "pace": [
-    305,
-    335
-   ],
-   "work": {
-    "n": 5,
-    "dist": 0,
-    "pace": [
-     246,
-     254
-    ],
-    "rec": "2′ trotant",
-    "sec": 120
-   },
-   "tssH": 65,
-   "key": false,
-   "ord": 1,
-   "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Ritme de cursa en dosis petites. Passa a divendres per no ajuntar-la amb les sèries; dissabte descans i diumenge la llarga.",
-   "steps": [
-    {
-     "l": "Escalfament",
-     "x": "15′ suau"
-    },
-    {
-     "l": "Principal",
-     "x": "5 × 2′ a 4:10/km amb 2′ trotant. És el ritme de la mitja: memoritza com respires"
-    },
-    {
-     "l": "Final",
-     "x": "Suau fins als 50′"
-    }
-   ],
-   "k": 1,
-   "id": "s20261218"
   },
   {
    "d": "2026-12-18",
@@ -6865,6 +6831,10 @@
   {
    "date": "2026-12-15",
    "text": "Ahir vas sortir a córrer després de la revisió: 6,25 km a 5:26, 34′ suaus i regulars. Bé, tot i ser dia de descans. Avui, a les 20:50, no hi ha sèries a Strava: les 4 × 1 km a 4:02–4:08 i el gimnàs A passen a demà. Dijous suau 45′ + rectes, divendres 5 × 2′ a 4:10, dissabte descans, diumenge 65′. Últims 7 dies ≈ 80 TSS: estàs fresc. Si ja les has fet aquest vespre, demà ho quadro."
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Dimecres sense cursa a Strava (20:50): les 4 × 1 km s'han tornat a quedar al calaix. Últims 7 dies ≈ 37 TSS, només els 34′ suaus de dilluns: estàs fresquíssim. Dijous, sèries a 4:02–4:08 + gimnàs A. Divendres 45′ suaus + rectes + gimnàs B. Els 5 × 2′ a 4:10 cauen aquesta setmana. Diumenge, 65′. Portes 2 dies de córrer en 14: o fem el pla a 4 dies, o el parlem, però així no arribem a 1:28."
   }
  ],
  "goals": [
