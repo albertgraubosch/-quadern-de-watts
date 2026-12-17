@@ -1,6 +1,6 @@
 {
- "version": 94,
- "updated": "2026-12-16T20:55",
+ "version": 95,
+ "updated": "2026-12-17T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -3096,7 +3096,9 @@
      "l": "Tornada a la calma",
      "x": "10′ molt suau + estiraments"
     }
-   ]
+   ],
+   "doneT": "No fet",
+   "doneNote": "Cap cursa a Strava a les 20:50. Tercera vegada que es mouen: aquesta setmana s'eliminen i tornen dimarts 22."
   },
   {
    "d": "2026-12-17",
@@ -3168,7 +3170,9 @@
     }
    ],
    "k": 1,
-   "id": "s20261215g"
+   "id": "s20261215g",
+   "doneT": "No fet",
+   "doneNote": "Sense sèries no hi ha dia dur: el gimnàs A també passa a dimarts 22."
   },
   {
    "id": "s20261217",
@@ -3187,7 +3191,7 @@
    "ord": 1,
    "k": 1,
    "fuel": "Només aigua",
-   "note": "Suau de veritat l'endemà de les sèries. Els 5 × 2′ a 4:10 d'aquesta setmana s'eliminen: no s'acumulen dues qualitats seguides.",
+   "note": "Tornada al córrer, sense pressa: 45′ suaus de veritat (res per sota de 5:05/km) i 6 rectes curtes per despertar les cames. Les sèries d'aquesta setmana s'eliminen: no es recuperen apilant.",
    "steps": [
     {
      "l": "Sessió",
@@ -3319,15 +3323,15 @@
    "type": "run",
    "z": "z4",
    "cat": "run",
-   "t": "5 × 1 km a 4:05",
-   "min": 55,
-   "km": 10,
+   "t": "4 × 1 km a 4:05",
+   "min": 50,
+   "km": 9,
    "pace": [
     305,
     335
    ],
    "work": {
-    "n": 5,
+    "n": 4,
     "dist": 1000,
     "pace": [
      242,
@@ -3339,7 +3343,7 @@
    "key": true,
    "ord": 1,
    "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Sèries: la clau de la setmana. Regulars, totes al mateix ritme; l'última ha de sortir igual que la primera, no més ràpida.",
+   "note": "Les 4 × 1 km que no han sortit aquesta setmana. Regulars, l'última igual que la primera. Si surten bé, el 29 en fem 5.",
    "steps": [
     {
      "l": "Escalfament",
@@ -3347,7 +3351,7 @@
     },
     {
      "l": "Sèries",
-     "x": "5 × 1 km a 4:02–4:08/km amb 2′ trotant"
+     "x": "4 × 1 km a 4:02–4:08/km amb 2′ trotant"
     },
     {
      "l": "Tornada a la calma",
@@ -6835,6 +6839,10 @@
   {
    "date": "2026-12-16",
    "text": "Dimecres sense cursa a Strava (20:50): les 4 × 1 km s'han tornat a quedar al calaix. Últims 7 dies ≈ 37 TSS, només els 34′ suaus de dilluns: estàs fresquíssim. Dijous, sèries a 4:02–4:08 + gimnàs A. Divendres 45′ suaus + rectes + gimnàs B. Els 5 × 2′ a 4:10 cauen aquesta setmana. Diumenge, 65′. Portes 2 dies de córrer en 14: o fem el pla a 4 dies, o el parlem, però així no arribem a 1:28."
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Dijous sense cursa a Strava (20:50): tercer dia seguit que les 4 × 1 km no surten. No les tornem a moure: aquesta setmana s'eliminen, també el gimnàs A. Últims 7 dies ≈ 37 TSS (els 34′ de dilluns). Divendres 45′ suaus + 6 rectes + gimnàs B, diumenge 65′ suaus. Dimarts 22, 4 × 1 km (no 5). Proposta: passem a 4 dies de córrer (Dt, Dj, Dv, Dg)? Digues-me què et va bé i ho reorganitzo."
   }
  ],
  "goals": [
