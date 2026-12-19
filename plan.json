@@ -1,6 +1,6 @@
 {
- "version": 96,
- "updated": "2026-12-18T20:55",
+ "version": 97,
+ "updated": "2026-12-19T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -3201,7 +3201,9 @@
      "l": "Rectes",
      "x": "6 × 20″ ràpides i relaxades (ritme de 5K), amb 1′ caminant entre"
     }
-   ]
+   ],
+   "doneT": "No fet",
+   "doneNote": "Cap cursa a Strava. No es recupera: diumenge, 55′ suaus."
   },
   {
    "d": "2026-12-18",
@@ -3271,7 +3273,9 @@
     }
    ],
    "k": 1,
-   "id": "s20261218g"
+   "id": "s20261218g",
+   "doneT": "No fet",
+   "doneNote": "Sense registre. Torna el divendres 25."
   },
   {
    "id": "s20261219",
@@ -3281,7 +3285,9 @@
    "min": 0,
    "ord": 1,
    "k": 1,
-   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
+   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga.",
+   "doneT": "Descans",
+   "doneNote": "Dissabte sense activitat a Strava. Descans complet abans de la tirada de diumenge."
   },
   {
    "d": "2026-12-20",
@@ -6847,6 +6853,10 @@
   {
    "date": "2026-12-18",
    "text": "Divendres sense cursa a Strava (20:50): ni els 45′ suaus ni el gimnàs B. No es recuperen. Últims 7 dies ≈ 37 TSS, només els 34′ de dilluns. Dissabte descans. Diumenge, 55′ suaus en lloc de 65′: en 18 dies has corregut dos cops i no vull que la tornada et castigui. Dimarts 22, 4 × 1 km a 4:02–4:08; el 29 en fem 5, no 6. Segueixo proposant 4 dies de córrer (Dt, Dj, Dv, Dg): digues-me si et va bé."
+  },
+  {
+   "date": "2026-12-19",
+   "text": "Dissabte de descans, sense bici ni cursa a Strava (20:50). Cap problema: tocava. Últims 7 dies ≈ 37 TSS, només els 34′ de dilluns, així que demà arribes fresquíssim. Diumenge, 55′ suaus a 5:05–5:35/km, res més ràpid: és la tornada. Dilluns descans i dimarts 22, 4 × 1 km a 4:02–4:08 + gimnàs A. Si diumenge surt bé, la setmana torna a rodar. Els 4 dies de córrer (Dt, Dj, Dv, Dg) segueixen sobre la taula."
   }
  ],
  "goals": [
