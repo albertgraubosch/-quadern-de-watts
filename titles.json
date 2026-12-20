@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-19T20:55",
+ "updated": "2026-12-20T20:55",
  "about": "Títols per a Strava. 'byDay': 5 frases fetes a mida per a l'activitat d'aquell dia (surten primer). 'phrases': banc general amb etiquetes (ride, run, gym, long, short, hard, easy, climb, morning, night, weekend, sunday, monday, weekday, rest, group, solo, pr); una frase només surt si l'activitat compleix totes les seves etiquetes. 'topical': actualitat amb dates (from/to).",
  "byDay": {
-  "2026-12-05": [
-   "Feijóo no parla anglès i jo encara no parlo gravel. Els Reis ja estan avisats.",
-   "Estocolm encén 19 instal·lacions pels 125 anys del Nobel. Jo he encès 1.134 metres de desnivell a 7 graus.",
-   "Vigília de Sant Nicolau: a Txèquia surten dimonis i segadores; a Salt, una grupeta demanant una gravel.",
-   "3h44 pedalant i quasi dues hores aturats: el Krillion té sis milions de jugadors diaris i nosaltres, la parada de cafè més llarga d'Europa.",
-   "Qatar voldria esborrar el 2026 de la memòria. Jo només els 1.134 metres de les cames, que demà hi ha llarga."
-  ],
   "2026-12-08": [
    "Avui tocava test de 2.000 m. N'he fet 103.800, per excés de zel.",
    "Pont de la Puríssima: 104 km i el Wahoo també ha fet festa, no ha guardat res.",

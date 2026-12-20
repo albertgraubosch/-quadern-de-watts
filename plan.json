@@ -1,6 +1,6 @@
 {
- "version": 97,
- "updated": "2026-12-19T20:55",
+ "version": 98,
+ "updated": "2026-12-20T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -3312,7 +3312,9 @@
     }
    ],
    "k": 1,
-   "id": "s20261220"
+   "id": "s20261220",
+   "doneT": "No fet",
+   "doneNote": "Cap cursa a Strava a les 20:50. No es recupera: dimarts tornem amb les sèries."
   },
   {
    "d": "2026-12-21",
@@ -3469,16 +3471,16 @@
    "type": "run",
    "z": "z3",
    "cat": "run",
-   "t": "6 km a ritme mitjà (4:30)",
-   "min": 50,
-   "km": 10,
+   "t": "4 km a ritme mitjà (4:30)",
+   "min": 42,
+   "km": 8.5,
    "pace": [
     305,
     335
    ],
    "work": {
     "n": 1,
-    "dist": 6000,
+    "dist": 4000,
     "pace": [
      265,
      275
@@ -3488,8 +3490,8 @@
    "tssH": 72,
    "key": true,
    "ord": 1,
-   "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Tempo: ritme controlat i constant, el que podries mantenir una hora. Practica beure en marxa.",
+   "fuel": "Aigua.",
+   "note": "Tornada al tempo amb prudència: 4 km en lloc de 6, perquè fa setmanes que gairebé no corres. Ritme controlat i constant. Si surt còmode, la setmana vinent tornem als 6 km.",
    "steps": [
     {
      "l": "Escalfament",
@@ -3497,7 +3499,7 @@
     },
     {
      "l": "Principal",
-     "x": "6 km seguits a 4:25–4:35/km"
+     "x": "4 km seguits a 4:25–4:35/km"
     },
     {
      "l": "Tornada a la calma",
@@ -3622,20 +3624,20 @@
    "z": "z2",
    "cat": "run",
    "key": true,
-   "t": "Tirada llarga 14 km suau",
-   "min": 80,
-   "km": 14,
+   "t": "Tirada llarga 12 km suau",
+   "min": 68,
+   "km": 12,
    "pace": [
     305,
     335
    ],
    "tssH": 58,
-   "fuel": "Esmorzar 2–3 h abans. Aigua i un gel a partir del km 10.",
-   "note": "Llarga i suau. La clau és el temps de peus, no el ritme.",
+   "fuel": "Esmorzar 2–3 h abans. Aigua; assaja un gel al km 8.",
+   "note": "Llarga i suau, però 12 km en lloc de 14: la de 55′ no ha sortit i no vull saltar esglaons. La clau és el temps de peus, no el ritme.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "14 km a 5:05–5:30/km, sempre podent parlar"
+     "x": "12 km a 5:05–5:30/km, sempre podent parlar"
     },
     {
      "l": "Després",
@@ -6857,6 +6859,10 @@
   {
    "date": "2026-12-19",
    "text": "Dissabte de descans, sense bici ni cursa a Strava (20:50). Cap problema: tocava. Últims 7 dies ≈ 37 TSS, només els 34′ de dilluns, així que demà arribes fresquíssim. Diumenge, 55′ suaus a 5:05–5:35/km, res més ràpid: és la tornada. Dilluns descans i dimarts 22, 4 × 1 km a 4:02–4:08 + gimnàs A. Si diumenge surt bé, la setmana torna a rodar. Els 4 dies de córrer (Dt, Dj, Dv, Dg) segueixen sobre la taula."
+  },
+  {
+   "date": "2026-12-20",
+   "text": "Diumenge sense cursa a Strava (20:50): els 55′ no han sortit. No es recuperen. Setmana tancada amb ≈37 TSS, només els 34′ de dilluns. Dilluns descans i dimarts 22, 4 × 1 km a 4:02–4:08 + gimnàs A: arribes fresc, però sense rodatge, així que escalfa 15′ de veritat. Dijous, tempo de 4 km (no 6) i diumenge llarga de 12 km (no 14). Primer tornem a la rutina; després pugem."
   }
  ],
  "goals": [
