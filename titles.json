@@ -2,13 +2,6 @@
  "updated": "2026-12-20T20:55",
  "about": "Títols per a Strava. 'byDay': 5 frases fetes a mida per a l'activitat d'aquell dia (surten primer). 'phrases': banc general amb etiquetes (ride, run, gym, long, short, hard, easy, climb, morning, night, weekend, sunday, monday, weekday, rest, group, solo, pr); una frase només surt si l'activitat compleix totes les seves etiquetes. 'topical': actualitat amb dates (from/to).",
  "byDay": {
-  "2026-12-08": [
-   "Avui tocava test de 2.000 m. N'he fet 103.800, per excés de zel.",
-   "Pont de la Puríssima: 104 km i el Wahoo també ha fet festa, no ha guardat res.",
-   "Escalfament per al Barça-City de la nit: quatre hores de rodatge sense VAR ni dades.",
-   "El Girona va guanyar 2-0 al Valladolid sense brillar. Jo, 104 km sense ni un watt registrat.",
-   "Si no és a Strava no ha passat. Per això l'he apuntat a mà, com els d'abans."
-  ],
   "2026-12-09": [
    "El Barça lidera Europa després de tombar el City. Jo lidero el Passeig de la Devesa a 5:01.",
    "Haaland va marcar i no va servir de res. Com les meves rectes d'avui: ningú les havia demanat.",
