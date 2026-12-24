@@ -1,6 +1,6 @@
 {
- "version": 101,
- "updated": "2026-12-23T20:55",
+ "version": 102,
+ "updated": "2026-12-24T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -3524,7 +3524,7 @@
    "tssH": 55,
    "ord": 1,
    "fuel": "Només aigua",
-   "note": "Suau de veritat: si et costa parlar, vas massa ràpid. El 80 % dels km del pla són així.",
+   "note": "Fa 10 dies que no corres. 35′ suaus de veritat (res per sota de 5:05/km) i 6 rectes relaxades. Pot ser al matí, abans del dinar de Nadal: l'objectiu és sortir per la porta.",
    "steps": [
     {
      "l": "Sessió",
@@ -3544,7 +3544,7 @@
    "t": "Gimnàs B: tren superior i core",
    "min": 45,
    "ord": 2,
-   "note": "Sense cames. Tren superior per tonificar i core per mantenir la postura quan arribi el cansament a la cursa.",
+   "note": "Opcional avui: si el dia de Nadal no hi cap, es fa dissabte. Sense cames. Tren superior per tonificar i core per mantenir la postura quan arribi el cansament a la cursa.",
    "steps": [
     {
      "l": "Escalfament",
@@ -3803,16 +3803,16 @@
    "type": "run",
    "z": "z3",
    "cat": "run",
-   "t": "2 × 3 km a 4:15",
-   "min": 55,
-   "km": 11,
+   "t": "2 × 2 km a 4:15",
+   "min": 48,
+   "km": 9,
    "pace": [
     305,
     335
    ],
    "work": {
     "n": 2,
-    "dist": 3000,
+    "dist": 2000,
     "pace": [
      252,
      258
@@ -3823,7 +3823,7 @@
    "key": true,
    "ord": 1,
    "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Tempo: ritme controlat i constant, el que podries mantenir una hora. Practica beure en marxa.",
+   "note": "Tempo rebaixat (2 × 2 km en lloc de 2 × 3 km): vens de dues setmanes gairebé sense córrer. Ritme controlat i constant, el que podries mantenir una hora. Practica beure en marxa.",
    "steps": [
     {
      "l": "Escalfament",
@@ -3831,7 +3831,7 @@
     },
     {
      "l": "Principal",
-     "x": "2 × 3 km a 4:12–4:18/km amb 3′ trotant"
+     "x": "2 × 2 km a 4:12–4:18/km amb 3′ trotant"
     },
     {
      "l": "Tornada a la calma",
@@ -6875,6 +6875,10 @@
   {
    "date": "2026-12-23",
    "text": "Dimecres sense cursa a Strava (20:50): els 40′ no han sortit. Ja són 9 dies sense córrer (l'última, 6,25 km a 5:26 el 14) i 0 TSS en 7 dies. Canvio el xip: demà res de sèries, 40′ suaus + 4 rectes; el gimnàs A cau. Divendres 35′ + gimnàs B, diumenge 10 km suaus i dimarts 29, 4 × 1 km (no 5). Proposta: si fins a cap d'any no hi ha 3 sortides, rebaixem el volum del bloc i revisem l'1:28. Ho parlem."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Nit de Nadal sense cursa a Strava (20:50). Ja són 10 dies parat i 0 TSS en 7 dies: no passa res, però ara toca tornar. Demà 35′ suaus + 6 rectes, millor al matí abans del dinar; el gimnàs B és opcional i pot anar a dissabte. Diumenge 10 km suaus, dimarts 4 × 1 km. El tempo del 31 el baixo a 2 × 2 km a 4:15. Si a cap d'any no hi ha 3 sortides, revisem volum i l'1:28. Bon Nadal!"
   }
  ],
  "goals": [
