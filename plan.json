@@ -1,6 +1,6 @@
 {
- "version": 102,
- "updated": "2026-12-24T20:55",
+ "version": 103,
+ "updated": "2026-12-25T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -3544,7 +3544,7 @@
    "t": "Gimnàs B: tren superior i core",
    "min": 45,
    "ord": 2,
-   "note": "Opcional avui: si el dia de Nadal no hi cap, es fa dissabte. Sense cames. Tren superior per tonificar i core per mantenir la postura quan arribi el cansament a la cursa.",
+   "note": "Opcional avui. Si el dia de Nadal no hi cap, passa a dissabte 26. Sense cames.",
    "steps": [
     {
      "l": "Escalfament",
@@ -3616,7 +3616,77 @@
    "min": 0,
    "ord": 1,
    "k": 1,
-   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
+   "note": "Descans de córrer. Si no has fet el gimnàs B el 25, fes-lo avui. Bici amb els col·legues opcional, en Z2 (res per sobre de 185 W) i màx. 2 h: demà hi ha la llarga."
+  },
+  {
+   "d": "2026-12-26",
+   "type": "gym",
+   "t": "Gimnàs B: tren superior i core",
+   "min": 45,
+   "ord": 2,
+   "note": "Ve d'avui 25 si no s'ha fet per Nadal. Sense cames (demà hi ha la llarga). Tren superior per tonificar i core per mantenir la postura a la cursa.",
+   "steps": [
+    {
+     "l": "Escalfament",
+     "x": "5′ de rem + mobilitat d'espatlles"
+    },
+    {
+     "l": "Tren superior",
+     "x": "Dominades, rem, press militar, flexions, bíceps i tríceps"
+    },
+    {
+     "l": "Core",
+     "x": "Dead bug i planxa lateral"
+    }
+   ],
+   "ex": [
+    {
+     "n": "Dominades",
+     "sets": 4,
+     "reps": "màx.",
+     "bw": true
+    },
+    {
+     "n": "Rem amb manuella",
+     "sets": 3,
+     "reps": "10–12"
+    },
+    {
+     "n": "Press militar amb manuelles",
+     "sets": 3,
+     "reps": "10"
+    },
+    {
+     "n": "Flexions",
+     "sets": 3,
+     "reps": "màx. − 2",
+     "bw": true
+    },
+    {
+     "n": "Curl de bíceps",
+     "sets": 2,
+     "reps": "12"
+    },
+    {
+     "n": "Extensió de tríceps",
+     "sets": 2,
+     "reps": "12"
+    },
+    {
+     "n": "Dead bug",
+     "sets": 2,
+     "reps": "10",
+     "bw": true
+    },
+    {
+     "n": "Planxa lateral",
+     "sets": 2,
+     "reps": "30″/costat",
+     "bw": true
+    }
+   ],
+   "k": 1,
+   "id": "s20261226g"
   },
   {
    "d": "2026-12-27",
@@ -3633,7 +3703,7 @@
    ],
    "tssH": 58,
    "fuel": "Esmorzar 2–3 h abans. Aigua; assaja un gel al km 7.",
-   "note": "Llarga i suau, però 10 km: vens de dues setmanes gairebé parat i no vull saltar esglaons. La clau és el temps de peus, no el ritme.",
+   "note": "Primera sortida després de gairebé dues setmanes parat. 10 km suaus, i si a la meitat les cames no responen, fes-ne 8 i ja està. La clau és el temps de peus, no el ritme.",
    "steps": [
     {
      "l": "Sessió",
@@ -3956,20 +4026,20 @@
    "z": "z2",
    "cat": "run",
    "key": true,
-   "t": "Tirada llarga 16 km suau",
-   "min": 90,
-   "km": 16,
+   "t": "Tirada llarga 13 km suau",
+   "min": 72,
+   "km": 13,
    "pace": [
     305,
     335
    ],
    "tssH": 58,
-   "fuel": "Esmorzar 2–3 h abans. Aigua i un gel a partir del km 10.",
-   "note": "Llarga i suau. La clau és el temps de peus, no el ritme.",
+   "fuel": "Esmorzar 2–3 h abans. Aigua i assaja un gel al km 8.",
+   "note": "Rebaixada de 16 a 13 km: no saltem de 0 a 16 en una setmana. Suau de veritat, temps de peus.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "16 km a 5:05–5:30/km, sempre podent parlar"
+     "x": "13 km a 5:05–5:30/km, sempre podent parlar"
     },
     {
      "l": "Després",
@@ -6879,6 +6949,10 @@
   {
    "date": "2026-12-24",
    "text": "Nit de Nadal sense cursa a Strava (20:50). Ja són 10 dies parat i 0 TSS en 7 dies: no passa res, però ara toca tornar. Demà 35′ suaus + 6 rectes, millor al matí abans del dinar; el gimnàs B és opcional i pot anar a dissabte. Diumenge 10 km suaus, dimarts 4 × 1 km. El tempo del 31 el baixo a 2 × 2 km a 4:15. Si a cap d'any no hi ha 3 sortides, revisem volum i l'1:28. Bon Nadal!"
+  },
+  {
+   "date": "2026-12-25",
+   "text": "Nadal sense cursa a Strava (20:50): 11 dies parat i 0 TSS en 7 dies. Avui era dia de família, cap drama. El gimnàs B passa a demà dissabte (sense cames) i la bici amb col·legues, si n'hi ha, màx. 2 h en Z2. Diumenge 10 km suaus: si a la meitat no hi ha cames, 8 km i prou. Dimarts 4 × 1 km. La llarga del 3/1 baixa de 16 a 13 km. Proposta: si a cap d'any no tens 3 sortides, rebaixem el volum del bloc i revisem l'1:28."
   }
  ],
  "goals": [
