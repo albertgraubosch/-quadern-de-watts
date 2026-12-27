@@ -1,6 +1,6 @@
 {
- "version": 104,
- "updated": "2026-12-26T20:55",
+ "version": 105,
+ "updated": "2026-12-27T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -3811,41 +3811,32 @@
   {
    "d": "2026-12-29",
    "type": "run",
-   "z": "z4",
+   "z": "z2",
    "cat": "run",
-   "t": "4 × 1 km a 4:05",
-   "min": 50,
-   "km": 9,
+   "t": "Córrer suau 40′ + 6 rectes",
+   "min": 44,
+   "km": 7.5,
    "pace": [
     305,
     335
    ],
-   "work": {
-    "n": 4,
-    "dist": 1000,
-    "pace": [
-     242,
-     248
-    ],
-    "rec": "2′"
-   },
-   "tssH": 72,
-   "key": true,
+   "tssH": 55,
+   "key": false,
    "ord": 1,
-   "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Tornen les sèries: 4 × 1 km, no 5. Si diumenge els 8 km han anat bé, endavant; si no, 3 × 1 km. Regulars, l'última igual que la primera.",
+   "fuel": "Només aigua",
+   "note": "13 dies sense córrer: la primera sortida és suau, no sèries. Si et costa parlar, vas massa ràpid. Les sèries de 1 km tornen la setmana vinent.",
    "steps": [
     {
-     "l": "Escalfament",
-     "x": "15′ suau a 5:20–5:40/km + 4 rectes de 20″"
+     "l": "Sessió",
+     "x": "40′ a 5:10–5:35/km, ritme de conversa"
     },
     {
-     "l": "Sèries",
-     "x": "4 × 1 km a 4:02–4:08/km amb 2′ trotant"
+     "l": "Rectes",
+     "x": "6 × 20″ ràpides i relaxades (ritme de 5K), amb 1′ caminant entre"
     },
     {
-     "l": "Tornada a la calma",
-     "x": "10′ molt suau + estiraments de bessons i maluc"
+     "l": "Després",
+     "x": "5′ caminant + estiraments de bessons i isquios"
     }
    ],
    "k": 1,
@@ -3857,7 +3848,7 @@
    "t": "Gimnàs A: cames per córrer + tren superior",
    "min": 50,
    "ord": 2,
-   "note": "Després de les sèries, el mateix dia (dur amb dur). Cames amb poc volum i pes moderat: l'objectiu és ser fort i resistent a les lesions, no acabar mort.",
+   "note": "Després de la cursa suau. Cames amb molt poc volum (1–2 sèries per exercici, pes moderat): tornem a començar, l'objectiu és no acabar adolorit. Tren superior normal.",
    "steps": [
     {
      "l": "Escalfament",
@@ -3929,9 +3920,9 @@
    "type": "run",
    "z": "z2",
    "cat": "run",
-   "t": "Córrer suau 45′",
-   "min": 45,
-   "km": 8.5,
+   "t": "Córrer suau 40′",
+   "min": 40,
+   "km": 7.5,
    "pace": [
     305,
     335
@@ -3940,11 +3931,11 @@
    "ord": 1,
    "k": 1,
    "fuel": "Només aigua",
-   "note": "Suau de veritat. És el dia que fa que les sèries de demà o d'ahir funcionin.",
+   "note": "Suau de veritat, 40′. Si ahir les cames van carregades, fes 30′ o canvia-ho per bici Z2 1h.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "45′ a 5:05–5:35/km, ritme de conversa"
+     "x": "40′ a 5:10–5:35/km, ritme de conversa"
     }
    ]
   },
@@ -3973,7 +3964,7 @@
    "key": true,
    "ord": 1,
    "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Tempo rebaixat (2 × 2 km en lloc de 2 × 3 km): vens de dues setmanes gairebé sense córrer. Ritme controlat i constant, el que podries mantenir una hora. Practica beure en marxa.",
+   "note": "Primer tempo després de l'aturada: 2 × 2 km controlats a 4:15, res per sota de 4:12. Si dimarts i dimecres no has sortit, fes-ho com a 45′ suaus i prou. Practica beure en marxa.",
    "steps": [
     {
      "l": "Escalfament",
@@ -4106,20 +4097,20 @@
    "z": "z2",
    "cat": "run",
    "key": true,
-   "t": "Tirada llarga 13 km suau",
-   "min": 72,
-   "km": 13,
+   "t": "Tirada llarga 11 km suau",
+   "min": 60,
+   "km": 11,
    "pace": [
     305,
     335
    ],
    "tssH": 58,
-   "fuel": "Esmorzar 2–3 h abans. Aigua i assaja un gel al km 8.",
-   "note": "Rebaixada de 16 a 13 km: no saltem de 0 a 16 en una setmana. Suau de veritat, temps de peus.",
+   "fuel": "Esmorzar 2–3 h abans. Aigua i assaja un gel al km 7.",
+   "note": "Rebaixada a 11 km: la llarga del 27 no s'ha fet i no saltem de 0 a 13. Suau de veritat, temps de peus.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "13 km a 5:05–5:30/km, sempre podent parlar"
+     "x": "11 km a 5:05–5:30/km, sempre podent parlar"
     },
     {
      "l": "Després",
@@ -4145,15 +4136,15 @@
    "type": "run",
    "z": "z4",
    "cat": "run",
-   "t": "5 × 1,5 km a 4:00",
-   "min": 62,
-   "km": 12,
+   "t": "4 × 1,5 km a 4:00",
+   "min": 56,
+   "km": 10.5,
    "pace": [
     305,
     335
    ],
    "work": {
-    "n": 5,
+    "n": 4,
     "dist": 1500,
     "pace": [
      237,
@@ -4165,7 +4156,7 @@
    "key": true,
    "ord": 1,
    "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Sèries: la clau de la setmana. Regulars, totes al mateix ritme; l'última ha de sortir igual que la primera, no més ràpida.",
+   "note": "Sèries: la clau de la setmana. 4 blocs, no 5: primera setmana de sèries després de l'aturada. Regulars; l'última igual que la primera.",
    "steps": [
     {
      "l": "Escalfament",
@@ -4173,7 +4164,7 @@
     },
     {
      "l": "Sèries",
-     "x": "5 × 1,5 km a 3:57–4:03/km amb 2′ trotant"
+     "x": "4 × 1,5 km a 3:57–4:03/km amb 2′ trotant"
     },
     {
      "l": "Tornada a la calma",
@@ -7037,6 +7028,10 @@
   {
    "date": "2026-12-26",
    "text": "Sant Esteve sense activitat a Strava (20:50): 12 dies sense córrer i 0 TSS en 7 dies. Avui ni gimnàs: el gimnàs B passa a dilluns 28 (sense cames). Demà la llarga baixa de 10 a 8 km a 5:10–5:35/km; si al km 6 vas sobrat, pots fer-ne 10. Dimarts 4 × 1 km (3 si diumenge costa). Proposta per parlar: si no surts demà, el 31 fem balanç i rebaixem el volum del bloc i l'1:28."
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Diumenge sense la llarga a Strava (20:50): 13 dies sense córrer i 0 TSS en 7 dies. Toca reiniciar amb cap. Dilluns gimnàs B. Dimarts, en lloc del 4 × 1 km, 40′ suaus + 6 rectes i gimnàs A amb molt poques cames. Dimecres 40′ suaus, dijous tempo 2 × 2 km a 4:15. La llarga del 3/1 baixa a 11 km i les sèries del 5/1 a 4 × 1,5 km. Proposta: el 31 parlem si cal rebaixar el volum del bloc i l'objectiu d'1:28."
   }
  ],
  "goals": [
