@@ -1,6 +1,6 @@
 {
- "version": 105,
- "updated": "2026-12-27T20:55",
+ "version": 106,
+ "updated": "2026-12-28T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -3726,7 +3726,9 @@
    ],
    "ord": 1,
    "k": 1,
-   "id": "s20261227"
+   "id": "s20261227",
+   "doneT": "No fet",
+   "doneNote": "Cap cursa a Strava a les 20:50. La llarga del 3/1 ja està rebaixada a 11 km."
   },
   {
    "d": "2026-12-28",
@@ -3736,7 +3738,9 @@
    "note": "Descans de córrer. Si pots, gimnàs B (sense cames).",
    "ord": 1,
    "k": 1,
-   "id": "s20261228"
+   "id": "s20261228",
+   "doneT": "Descans",
+   "doneNote": "Cap activitat a Strava a les 20:50."
   },
   {
    "d": "2026-12-28",
@@ -3806,7 +3810,9 @@
     }
    ],
    "k": 1,
-   "id": "s20261228g"
+   "id": "s20261228g",
+   "doneT": "No fet",
+   "doneNote": "Cap registre a les 20:50. No es mou: el proper gimnàs B és l'1 de gener."
   },
   {
    "d": "2026-12-29",
@@ -3824,7 +3830,7 @@
    "key": false,
    "ord": 1,
    "fuel": "Només aigua",
-   "note": "13 dies sense córrer: la primera sortida és suau, no sèries. Si et costa parlar, vas massa ràpid. Les sèries de 1 km tornen la setmana vinent.",
+   "note": "14 dies sense córrer: la primera sortida és suau, no sèries. Si et costa parlar, vas massa ràpid. Si als 30′ vas just, talla i fes les rectes. Les sèries tornen la setmana vinent.",
    "steps": [
     {
      "l": "Sessió",
@@ -3848,7 +3854,7 @@
    "t": "Gimnàs A: cames per córrer + tren superior",
    "min": 50,
    "ord": 2,
-   "note": "Després de la cursa suau. Cames amb molt poc volum (1–2 sèries per exercici, pes moderat): tornem a començar, l'objectiu és no acabar adolorit. Tren superior normal.",
+   "note": "Després de la cursa suau. Cames amb molt poc volum (1 sèrie per exercici, pes moderat): després de 2 setmanes parat, l'objectiu és no acabar adolorit. Tren superior normal i dominades.",
    "steps": [
     {
      "l": "Escalfament",
@@ -3870,13 +3876,13 @@
    "ex": [
     {
      "n": "Zancada búlgara",
-     "sets": 2,
+     "sets": 1,
      "reps": "8/cama",
      "tip": "Puja de pes quan les 2 últimes surtin fàcils (ara 10 kg per mà)."
     },
     {
      "n": "Pes mort romanès",
-     "sets": 2,
+     "sets": 1,
      "reps": "8–10",
      "tip": "Barra de 40 kg. Esquena neutra, baixa fins a sota el genoll."
     },
@@ -7032,6 +7038,10 @@
   {
    "date": "2026-12-27",
    "text": "Diumenge sense la llarga a Strava (20:50): 13 dies sense córrer i 0 TSS en 7 dies. Toca reiniciar amb cap. Dilluns gimnàs B. Dimarts, en lloc del 4 × 1 km, 40′ suaus + 6 rectes i gimnàs A amb molt poques cames. Dimecres 40′ suaus, dijous tempo 2 × 2 km a 4:15. La llarga del 3/1 baixa a 11 km i les sèries del 5/1 a 4 × 1,5 km. Proposta: el 31 parlem si cal rebaixar el volum del bloc i l'objectiu d'1:28."
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Dilluns sense activitat a Strava (20:50): 14 dies sense córrer i 0 TSS en 7 dies. El gimnàs B d'avui no el movem: el proper és l'1 de gener. Demà, la tornada: 40′ suaus a 5:10–5:35 + 6 rectes, i gimnàs A amb 1 sèrie de cames i tren superior normal. Si als 30′ vas just, talla. Dijous 2 × 2 km a 4:15 només si dimarts i dimecres has sortit. Proposta: el 31 parlem del volum del bloc i de l'1:28."
   }
  ],
  "goals": [
