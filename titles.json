@@ -1,15 +1,7 @@
 {
  "updated": "2026-12-24T20:55",
  "about": "Títols per a Strava. 'byDay': 5 frases fetes a mida per a l'activitat d'aquell dia (surten primer). 'phrases': banc general amb etiquetes (ride, run, gym, long, short, hard, easy, climb, morning, night, weekend, sunday, monday, weekday, rest, group, solo, pr); una frase només surt si l'activitat compleix totes les seves etiquetes. 'topical': actualitat amb dates (from/to).",
- "byDay": {
-  "2026-12-14": [
-   "El Barça en porta deu de seguides. Jo, un dilluns de descans, n'he fet una de més.",
-   "Sis gols a la Rosaleda sense Lamine ni Pedri. Sis quilòmetres sense pla ni permís.",
-   "Onze punts d'avantatge sobre el Madrid. Jo, cap sobre el coach: dilluns era descans.",
-   "El Màlaga sense guanyar i jo sense pressa: 5:26 i a sopar.",
-   "Fermín en va fer dos abans del descans. Jo n'he fet un de dilluns, sense descans."
-  ]
- },
+ "byDay": {},
  "phrases": [
   {
    "t": "Rodalies arriba tard. Jo també, però almenys arribo.",
