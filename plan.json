@@ -1,6 +1,6 @@
 {
- "version": 107,
- "updated": "2026-12-29T20:55",
+ "version": 108,
+ "updated": "2026-12-30T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -4213,19 +4213,19 @@
    "type": "run",
    "z": "z4",
    "cat": "run",
-   "t": "4 × 1,5 km a 4:00",
-   "min": 56,
-   "km": 10.5,
+   "t": "5 × 1 km a 4:05",
+   "min": 52,
+   "km": 9.5,
    "pace": [
     305,
     335
    ],
    "work": {
-    "n": 4,
-    "dist": 1500,
+    "n": 5,
+    "dist": 1000,
     "pace": [
-     237,
-     243
+     242,
+     248
     ],
     "rec": "2′"
    },
@@ -4233,7 +4233,7 @@
    "key": true,
    "ord": 1,
    "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Sèries: la clau de la setmana. 4 blocs, no 5: primera sessió de qualitat després de l'aturada. Regulars; l'última igual que la primera. Si aquesta setmana no has fet almenys 3 sortides, fes-ne 3.",
+   "note": "Sèries: la clau de la setmana, però de tornada després de 16 dies parat. 5 × 1 km a 4:05, no a 4:00: primer recuperem el ritme, després el pugem. Regulars; l'últim igual que el primer. Si aquesta setmana no has fet almenys 3 sortides, fes-ne 3.",
    "steps": [
     {
      "l": "Escalfament",
@@ -4241,7 +4241,7 @@
     },
     {
      "l": "Sèries",
-     "x": "4 × 1,5 km a 3:57–4:03/km amb 2′ trotant"
+     "x": "5 × 1 km a 4:02–4:08/km amb 2′ trotant"
     },
     {
      "l": "Tornada a la calma",
@@ -4353,16 +4353,16 @@
    "type": "run",
    "z": "z3",
    "cat": "run",
-   "t": "8 km a 4:20",
-   "min": 62,
-   "km": 12,
+   "t": "6 km a 4:20",
+   "min": 54,
+   "km": 10,
    "pace": [
     305,
     335
    ],
    "work": {
     "n": 1,
-    "dist": 8000,
+    "dist": 6000,
     "pace": [
      257,
      263
@@ -4373,7 +4373,7 @@
    "key": true,
    "ord": 1,
    "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Tempo: ritme controlat i constant, el que podries mantenir una hora. Practica beure en marxa.",
+   "note": "Tempo rebaixat de 8 a 6 km per l'aturada. Ritme controlat i constant, el que podries mantenir una hora. Practica beure en marxa.",
    "steps": [
     {
      "l": "Escalfament",
@@ -4381,7 +4381,7 @@
     },
     {
      "l": "Principal",
-     "x": "8 km seguits a 4:17–4:23/km"
+     "x": "6 km seguits a 4:17–4:23/km"
     },
     {
      "l": "Tornada a la calma",
@@ -7117,6 +7117,10 @@
   {
    "date": "2026-12-29",
    "text": "Dimarts sense activitat a Strava (20:50): 15 dies sense córrer i 0 TSS en 7 dies. Ni drama ni pressa: dimecres és la tornada, 40′ suaus + 6 rectes. El tempo de dijous 31 s'ajorna i passa a 40′ suaus + gimnàs A amb 1 sèrie de cames. Divendres suau i gimnàs B. La llarga de diumenge baixa a 10 km. Proposta: dijous parlem de rebaixar el volum del bloc i l'objectiu d'1:28 cap a 1:30."
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Dimecres sense activitat a Strava (20:50): 16 dies sense córrer i 0 TSS en 7 dies. La tornada passa a demà: 40′ suaus a 5:10–5:35 + 6 rectes, i gimnàs A amb 1 sèrie de cames. Dissabte descans, diumenge 10 km suaus. Ajusto la setmana que ve: dimarts 5 × 1 km a 4:05 en lloc de 4 × 1,5 km a 4:00, i el tempo de dijous baixa de 8 a 6 km. Proposta: parlem de l'1:28 cap a 1:30."
   }
  ],
  "goals": [
