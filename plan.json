@@ -1,6 +1,6 @@
 {
- "version": 109,
- "updated": "2026-12-31T20:55",
+ "version": 110,
+ "updated": "2027-01-01T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -4165,12 +4165,36 @@
   {
    "id": "s20270102",
    "d": "2027-01-02",
-   "type": "rest",
-   "t": "Descans (o bici amb els col·legues)",
-   "min": 0,
+   "type": "run",
+   "z": "z2",
+   "cat": "run",
+   "t": "Córrer suau 40′ + 6 rectes",
+   "min": 44,
+   "km": 7.5,
+   "pace": [
+    305,
+    335
+   ],
+   "tssH": 55,
+   "key": false,
    "ord": 1,
    "k": 1,
-   "note": "Descans de córrer. Si et ve de gust sortir amb bici amb els col·legues, endavant, però en Z2 (res per sobre de 185 W) i sense passar de 2–3 h: demà hi ha la llarga."
+   "fuel": "Només aigua",
+   "note": "La tornada passa a dissabte: 18 dies sense córrer. Suau de veritat; si als 30′ vas just, talla i fes les rectes. Avui, res de bici.",
+   "steps": [
+    {
+     "l": "Sessió",
+     "x": "40′ a 5:10–5:35/km, ritme de conversa"
+    },
+    {
+     "l": "Rectes",
+     "x": "6 × 20″ ràpides i relaxades (ritme de 5K), amb 1′ caminant entre"
+    },
+    {
+     "l": "Després",
+     "x": "5′ caminant + estiraments de bessons i isquios"
+    }
+   ]
   },
   {
    "d": "2027-01-03",
@@ -4187,7 +4211,7 @@
    ],
    "tssH": 58,
    "fuel": "Esmorzar 2–3 h abans. Només aigua.",
-   "note": "Rebaixada a 8 km: 17 dies parat i és la segona sortida. Temps de peus, res més. Si al km 6 vas sobrat, pots arribar a 9.",
+   "note": "Segona sortida després de l'aturada i dos dies seguits: 8 km de temps de peus, res més. Si tens les cames pesades de dissabte, queda't en 7 km.",
    "steps": [
     {
      "l": "Sessió",
@@ -7103,6 +7127,10 @@
   {
    "date": "2026-12-31",
    "text": "Dijous sense activitat a Strava (20:50): 17 dies sense córrer i 0 TSS en 7 dies. Tanquem l'any i demà, la tornada: 40′ suaus + 6 rectes i gimnàs B. Diumenge, 8 km suaus. Dimarts 5, 45′ suaus en lloc de sèries; el 5 × 1 km a 4:05 passa a dijous 7 (substitueix el tempo). La llarga del 10 baixa de 17 a 13 km suaus. Proposta: parlem de l'1:28 cap a 1:30. Bon any!"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Divendres sense activitat a Strava (20:50): 18 dies sense córrer i 0 TSS en 7 dies. Cap problema, però ara sí: la tornada passa a demà dissabte, 40′ suaus a 5:10–5:35 + 6 rectes (dissabte sense bici). Diumenge, 8 km suaus (7 si notes les cames). Dimarts i dimecres suaus; amb aquestes 4 sortides, el 5 × 1 km a 4:05 de dijous 7 es manté. Proposta pendent: parlem de l'1:28 cap a 1:30."
   }
  ],
  "goals": [
