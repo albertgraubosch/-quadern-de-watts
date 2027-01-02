@@ -1,6 +1,6 @@
 {
- "version": 110,
- "updated": "2027-01-01T20:55",
+ "version": 111,
+ "updated": "2027-01-02T20:55",
  "athlete": {
   "name": "Albert Grau",
   "weight": 75,
@@ -4194,28 +4194,34 @@
      "l": "Després",
      "x": "5′ caminant + estiraments de bessons i isquios"
     }
-   ]
+   ],
+   "doneT": "No fet",
+   "doneNote": "Cap activitat a Strava a les 20:50. La tornada passa a diumenge 3."
   },
   {
    "d": "2027-01-03",
    "type": "run",
    "z": "z2",
    "cat": "run",
-   "key": true,
-   "t": "Tirada llarga 8 km suau",
-   "min": 45,
-   "km": 8,
+   "key": false,
+   "t": "Córrer suau 40′ + 6 rectes",
+   "min": 44,
+   "km": 7.5,
    "pace": [
     305,
     335
    ],
-   "tssH": 58,
-   "fuel": "Esmorzar 2–3 h abans. Només aigua.",
-   "note": "Segona sortida després de l'aturada i dos dies seguits: 8 km de temps de peus, res més. Si tens les cames pesades de dissabte, queda't en 7 km.",
+   "tssH": 55,
+   "fuel": "Esmorzar lleuger 2 h abans. Només aigua.",
+   "note": "La tornada passa a diumenge: 19 dies sense córrer. En lloc dels 8 km, 40′ suaus de veritat. Si als 30′ vas just, talla i fes les rectes.",
    "steps": [
     {
      "l": "Sessió",
-     "x": "8 km a 5:05–5:30/km, sempre podent parlar"
+     "x": "40′ a 5:10–5:35/km, ritme de conversa"
+    },
+    {
+     "l": "Rectes",
+     "x": "6 × 20″ ràpides i relaxades (ritme de 5K), amb 1′ caminant entre"
     },
     {
      "l": "Després",
@@ -4560,19 +4566,19 @@
    "type": "run",
    "z": "z5",
    "cat": "run",
-   "t": "8 × 800 m a 3:48",
-   "min": 60,
-   "km": 11,
+   "t": "6 × 800 m a 3:50",
+   "min": 55,
+   "km": 10,
    "pace": [
     305,
     335
    ],
    "work": {
-    "n": 8,
+    "n": 6,
     "dist": 800,
     "pace": [
-     225,
-     231
+     227,
+     233
     ],
     "rec": "2′"
    },
@@ -4580,7 +4586,7 @@
    "key": true,
    "ord": 1,
    "fuel": "Aigua. Si passa de 75′, un gel a mitja sessió.",
-   "note": "Sèries: la clau de la setmana. Regulars, totes al mateix ritme; l'última ha de sortir igual que la primera, no més ràpida.",
+   "note": "Rebaixada de 8 × 800 a 3:48 a 6 × 800 a 3:50: tot just tornem de 3 setmanes parat. Si el 5 × 1 km del dia 7 surt a 4:05 amb esforç ≤ 7, en farem 7. L'última igual que la primera.",
    "steps": [
     {
      "l": "Escalfament",
@@ -4588,7 +4594,7 @@
     },
     {
      "l": "Sèries",
-     "x": "8 × 800 m a 3:45–3:51/km amb 2′ trotant"
+     "x": "6 × 800 m a 3:47–3:53/km amb 2′ trotant"
     },
     {
      "l": "Tornada a la calma",
@@ -7131,6 +7137,10 @@
   {
    "date": "2027-01-01",
    "text": "Divendres sense activitat a Strava (20:50): 18 dies sense córrer i 0 TSS en 7 dies. Cap problema, però ara sí: la tornada passa a demà dissabte, 40′ suaus a 5:10–5:35 + 6 rectes (dissabte sense bici). Diumenge, 8 km suaus (7 si notes les cames). Dimarts i dimecres suaus; amb aquestes 4 sortides, el 5 × 1 km a 4:05 de dijous 7 es manté. Proposta pendent: parlem de l'1:28 cap a 1:30."
+  },
+  {
+   "date": "2027-01-02",
+   "text": "Dissabte sense activitat a Strava (20:50): 19 dies sense córrer i 0 TSS en 7 dies. Sense drama, però ara toca arrencar. Demà diumenge, en lloc dels 8 km, la tornada: 40′ suaus a 5:10–5:35 + 6 rectes. Dimarts 45′ i dimecres 50′ suaus; si fas les tres, dijous 7 hi ha el 5 × 1 km a 4:05. Rebaixo les sèries del 12: 6 × 800 a 3:50 (eren 8 a 3:48). Proposta pendent: 1:28 cap a 1:30."
   }
  ],
  "goals": [
